@@ -1,51 +1,56 @@
 {
   "name": "Vijeth's Project Portfolio",
   "short_name": "Vijeth's Portfolio",
-  "start_url": "/index.html",
+  "description": "Vijeth's Project Portfolio",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#1446a0",
-  "theme_color": "#F5D547",
-  "orientation": "portrait-primary",
+  "orientation": "any",
+  "background_color": "#141a2e",
+  "theme_color": "#f6c453",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "portfolio",
+    "personal"
+  ],
   "icons": [
     {
-      "src": "/assets/img/icons/android-icon-72x72.png",
+      "src": "assets/img/icons/icon-96x96.png",
+      "sizes": "96x96",
       "type": "image/png",
-      "sizes": "72x72"
+      "purpose": "any"
     },
     {
-      "src": "/assets/img/icons/android-icon-96x96.png",
+      "src": "assets/img/icons/icon-152x152.png",
+      "sizes": "152x152",
       "type": "image/png",
-      "sizes": "96x96"
+      "purpose": "any"
     },
     {
-      "src": "/assets/img/icons/apple-icon-120x120.png",
+      "src": "assets/img/icons/icon-192x192.png",
+      "sizes": "192x192",
       "type": "image/png",
-      "sizes": "120x120"
+      "purpose": "any"
     },
     {
-      "src": "/assets/img/icons/ms-icon-144x144.png",
+      "src": "assets/img/icons/icon-384x384.png",
+      "sizes": "384x384",
       "type": "image/png",
-      "sizes": "144x144"
+      "purpose": "any"
     },
     {
-      "src": "/assets/img/icons/apple-icon-152x152.png",
+      "src": "assets/img/icons/icon-512x512.png",
+      "sizes": "512x512",
       "type": "image/png",
-      "sizes": "152x152"
+      "purpose": "any"
     },
     {
-      "src": "/assets/img/icons/android-icon-192x192.png",
+      "src": "assets/img/icons/icon-maskable-512x512.png",
+      "sizes": "512x512",
       "type": "image/png",
-      "sizes": "192x192"
-    },
-    {
-      "src": "/assets/img/icons/ms-icon-310x310.png",
-      "type": "image/png",
-      "sizes": "310x310"
-    },
-    {
-      "src": "/assets/img/icons/ms-icon-512x512.png",
-      "type": "image/png",
-      "sizes": "512x512"
+      "purpose": "maskable"
     }
   ]
 }
