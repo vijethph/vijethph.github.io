@@ -47,7 +47,8 @@ function initNavHighlight() {
   };
 
   const update = () => {
-    const line = window.scrollY + (nav ? nav.offsetHeight : 70) + 28;
+    const navHeight = nav ? nav.offsetHeight : 70;
+    const line = window.scrollY + navHeight + 24;
     let current = null;
     for (const { el, link } of sections) {
       const top = el.getBoundingClientRect().top + window.scrollY;
@@ -72,6 +73,25 @@ function initNavHighlight() {
   window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("resize", onScroll);
   window.addEventListener("hashchange", update);
+  window.addEventListener("load", update);
+  document.fonts && document.fonts.ready.then(update).catch(() => {});
+
+  // Clicked link highlights immediately (before smooth scrolling finishes).
+  links.forEach((link) => link.addEventListener("click", () => setActive(link)));
+
+  // IntersectionObserver safety net: middle band of the viewport.
+  if ("IntersectionObserver" in window) {
+    const byEl = new Map(sections.map((s) => [s.el, s.link]));
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) setActive(byEl.get(entry.target));
+        }
+      },
+      { rootMargin: "-40% 0px -50% 0px", threshold: 0 },
+    );
+    sections.forEach(({ el }) => observer.observe(el));
+  }
   update();
 }
 

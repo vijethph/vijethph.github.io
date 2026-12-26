@@ -229,7 +229,7 @@ img { image-rendering: pixelated; }
   align-items: center;
   justify-content: center;
   gap: 0.85rem;
-  margin: 1.1rem auto 2.4rem;
+  margin: 1.9rem auto 3.1rem;
   color: var(--px-gold);
 }
 .px-divider .px-line {
@@ -365,6 +365,7 @@ img { image-rendering: pixelated; }
   text-transform: uppercase;
 }
 .masthead-subheading {
+  margin-top: 0.4rem;
   font-family: "Press Start 2P", monospace;
   font-size: clamp(0.8rem, 1.9vw, 1rem);
   color: var(--px-gold);
@@ -1108,4 +1109,13 @@ details.px-more .px-list { margin-top: 0.6rem; }
 }
 @media (max-width: 575.98px) {
   .px-contact-panel { padding: 1.2rem 1.1rem; }
+}
+
+/* ---------- Avataaars hero image ---------- */
+.masthead-avatar-img {
+  width: 180px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1.6rem;
+  filter: drop-shadow(5px 5px 0 rgba(10, 14, 26, 0.55));
 }

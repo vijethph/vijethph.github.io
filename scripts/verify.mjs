@@ -212,6 +212,12 @@ async function main() {
     fail("GitHub and blog buttons are not below About text");
   else ok("GitHub and blog buttons sit below About section text");
 
+  if (!html.includes('src="assets/img/avataaars.svg"')) fail("hero does not use the Avataaars image");
+  else ok("hero uses the Avataaars image");
+  const pixelCss = await read("css/pixel.css");
+  if (!/\.px-divider \{[^}]*1\.9rem auto 3\.1rem/.test(pixelCss)) fail("hero name-to-tagline spacing is too small");
+  else ok("hero has extra spacing between name and tagline");
+
   mustContain("original About text", [
     "I am a student at University College Dublin",
     "This portfolio showcases the projects I have completed",
@@ -259,11 +265,11 @@ async function main() {
   ok(`checked ${refs.size} local references in index.html`);
   for (const required of [
     "assets/img/avatar.png",
+    "assets/img/avataaars.svg",
     "assets/img/hero.png",
     "assets/img/sections/side-stars.png",
     "assets/img/sections/side-lanterns.png",
     "assets/img/sections/side-circuit.png",
-    "assets/img/portfolio/placeholder.png",
     "assets/fonts/PressStart2P.woff2",
     "assets/fonts/VT323.woff2",
     "assets/fonts/devicon-subset.woff2",
@@ -293,6 +299,14 @@ async function main() {
     "FeedHubRSS.png": true,
     "ide.png": true,
     "cinematicshomepage.jpg": true,
+    "aegis.png": true,
+    "sentinel-breach.png": true,
+    "bombscape.png": true,
+    "the-mole.png": true,
+    "navflux.png": true,
+    "ar-adblocker.png": true,
+    "mediflow.png": true,
+    "weatherforge.png": true,
   };
   for (const img of Object.keys(expectedModalImages)) {
     if (!html.includes(`src="assets/img/portfolio/${img}"`)) fail(`original modal image not used: ${img}`);

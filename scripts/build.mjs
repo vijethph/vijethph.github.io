@@ -194,7 +194,7 @@ const DIVIDER_SVG =
 function renderHero(r) {
   const b = r.basics || {};
   return `
-          <img class="px-avatar" src="assets/img/avatar.png" alt="Pixel art portrait of ${esc(b.name)}" width="128" height="128">
+          <img class="masthead-avatar-img" src="assets/img/avataaars.svg" alt="Avatar of ${esc(b.name)}" width="264" height="280">
           <h1 class="masthead-heading">${esc(b.name)}</h1>
           <div class="px-divider px-divider--small" aria-hidden="true">
             <span class="px-line"></span>
@@ -362,8 +362,16 @@ const PROJECT_COVER = {
   "Augmented Reality Ad Blocker": "ar-adblocker",
 };
 
-/* Original modal screenshots restored from git, plus per-project placeholders to replace later */
+/* Modal screenshots: user-provided images where available */
 const PROJECT_MODAL_IMAGE = {
+  "AEGIS (Adaptive Exam Guardian and Integrity System)": "assets/img/portfolio/aegis.png",
+  "Sentinel Breach": "assets/img/portfolio/sentinel-breach.png",
+  Bombscape: "assets/img/portfolio/bombscape.png",
+  "The Mole": "assets/img/portfolio/the-mole.png",
+  Navflux: "assets/img/portfolio/navflux.png",
+  "Augmented Reality Ad Blocker": "assets/img/portfolio/ar-adblocker.png",
+  MediFlow: "assets/img/portfolio/mediflow.png",
+  WeatherForge: "assets/img/portfolio/weatherforge.png",
   Insight: "assets/img/portfolio/InsightArchitecture3.png",
   FeedHub: "assets/img/portfolio/FeedHubRSS.png",
   PlacementCell: "assets/img/portfolio/ide.png",

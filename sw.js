@@ -1,7 +1,7 @@
 /* Service worker for portfolio PWA. */
 
 const APP_PREFIX = "Vijeth Portfolio";
-const VERSION = "version_11";
+const VERSION = "version_12";
 const CACHE_NAME = `${APP_PREFIX} ${VERSION}`;
 
 const PRECACHE = [
@@ -40,6 +40,7 @@ const PRECACHE = [
   "/assets/fonts/VT323.woff2",
   "/assets/fonts/devicon-subset.woff2",
   "/assets/img/avatar.png",
+  "/assets/img/avataaars.svg",
   "/assets/img/hero.png",
   "/assets/img/sections/side-stars.png",
   "/assets/img/sections/side-lanterns.png",
@@ -59,16 +60,16 @@ const PRECACHE = [
   "/assets/img/covers/weatherforge.png",
   "/assets/img/portfolio/FeedHubRSS.png",
   "/assets/img/portfolio/InsightArchitecture3.png",
+  "/assets/img/portfolio/aegis.png",
+  "/assets/img/portfolio/ar-adblocker.png",
+  "/assets/img/portfolio/bombscape.png",
   "/assets/img/portfolio/cinematicshomepage.jpg",
   "/assets/img/portfolio/ide.png",
-  "/assets/img/portfolio/placeholder-aegis.png",
-  "/assets/img/portfolio/placeholder-ar-adblocker.png",
-  "/assets/img/portfolio/placeholder-bombscape.png",
-  "/assets/img/portfolio/placeholder-mediflow.png",
-  "/assets/img/portfolio/placeholder-navflux.png",
-  "/assets/img/portfolio/placeholder-sentinel-breach.png",
-  "/assets/img/portfolio/placeholder-the-mole.png",
-  "/assets/img/portfolio/placeholder-weatherforge.png",
+  "/assets/img/portfolio/mediflow.png",
+  "/assets/img/portfolio/navflux.png",
+  "/assets/img/portfolio/sentinel-breach.png",
+  "/assets/img/portfolio/the-mole.png",
+  "/assets/img/portfolio/weatherforge.png",
   /* @sw:project-images:end */
   "/assets/img/icons/favicon-16x16.png",
   "/assets/img/icons/favicon-32x32.png",

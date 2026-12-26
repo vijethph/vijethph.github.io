@@ -64,16 +64,9 @@ The build script does not touch the hand-written parts of `index.html`:
 
 ## Replace modal images and covers
 
-Project cards use cover images from `assets/img/covers/<slug>.png`.
+Project cards use cover images from `assets/img/covers/<slug>.png`. The hero uses `assets/img/avataaars.svg` over the pixel workshop background.
 
-Project modals use images from `assets/img/portfolio/`:
-- Insight: `InsightArchitecture3.png`
-- FeedHub: `FeedHubRSS.png`
-- PlacementCell: `ide.png`
-- Cinematics: `cinematicshomepage.jpg`
-- The other 8 projects: `placeholder-<slug>.png` for each project
-
-If you want to use your own image for a project, replace its `placeholder-<slug>.png` file and keep the same file name and PNG format. Then run `node scripts/build.mjs`. The build updates the image dimensions and the service worker precache list automatically.
+Project modals use images from `assets/img/portfolio/`. All 12 projects have an image now. The mapping from project name to file name in `scripts/build.mjs` decides which image each modal shows. If you replace an image file, keep the same file name and format, then run `node scripts/build.mjs`. The build updates the image dimensions and the service worker precache list automatically.
 
 ## Contact form note
 
