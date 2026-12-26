@@ -1,0 +1,4 @@
+# Local resume copy fetched from the gist (source of truth lives in the gist)
+resume.json
+# Scratch folder used while planning; deleted before commit
+tmp/

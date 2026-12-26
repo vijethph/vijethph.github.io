@@ -1,1627 +1,1740 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
   <head>
-    <meta http-equiv="Content-Type" content="text/html;" charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
-    />
-    <meta name="description" content="Vijeth's Project Portfolio" />
-    <meta name="author" content="Vijeth P H" />
-    <link
-      rel="shortcut icon"
-      href="assets/img/avataaars.svg"
-      type="image/x-icon"
-    />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Vijeth's Project Portfolio">
+    <meta name="author" content="Vijeth P H">
     <title>Vijeth P H - Personal Project Portfolio</title>
-    <!-- Font Awesome icons (free version)-->
+    <meta name="theme-color" content="#f6c453">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/icons/favicon-16x16.png">
+    <link rel="apple-touch-icon" href="assets/img/icons/apple-touch-icon-180x180.png">
+    <link rel="preload" href="assets/fonts/PressStart2P.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/VT323.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/img/hero.png" as="image" fetchpriority="high">
+    <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
     <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.css"
-      integrity="sha512-3icgkoIO5qm2D4bGSUkPqeQ96LS8+ukJC7Eqhl1H5B2OJMEnFqLmNDxXVmtV/eq5M65tTDkUYS/Q0P4gvZv+yA=="
-      crossorigin="anonymous"
-    />
-    <link 
-      rel="stylesheet" 
-      href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.16.0/devicon-base.css" 
-      integrity="sha512-EQHRJ1ka+L/5fI6UcCV8hrQXGLlwGv2hRwRYKa2KQNwzIcZ8vK5u6Ek/Xa4aVYxiUawHOjEFDTs3B03AEe9zaw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/js/all.js"
-      integrity="sha512-ia48mJh6IXv6baAI07Ib/crgsG/MD4tbSnOndWLo3GSExMhYsn1xPbni40VamCaXWk79t1dxi/JahsqOFazkew=="
-      crossorigin="anonymous"
-    ></script>
-
-    <!-- Google fonts-->
-    <link
-      href="https://fonts.googleapis.com/css?family=Montserrat:400,700"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <link
-      href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic"
-      rel="stylesheet"
-      type="text/css"
-    />
-    <!-- Core theme CSS (includes Bootstrap)-->
-    <link href="css/styles.css" rel="stylesheet" />
-    <!-- Theme CSS -->
-    <link rel="manifest" href="manifest.json" />
-    <link
-      rel="apple-touch-icon"
-      href="assets/img/icons/android-icon-96x96.png"
-    />
-    <meta name="apple-mobile-web-app-status-bar" content="#FFE1C4" />
-    <meta name="theme-color" content="#FFE1C4" />
+      rel="preload"
+      as="style"
+      href="assets/vendor/fontawesome/css/all.min.css"
+      onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="css/devicon-subset.css">
+    <link rel="stylesheet" href="css/pixel.css">
+    <noscript>
+      <style>
+        /* Without JavaScript all resume details stay reachable on one page. */
+        .collapse { display: block !important; }
+        .modal { position: static !important; display: block !important; height: auto; overflow: visible; }
+        .modal.fade .modal-dialog { transform: none !important; }
+        .modal-dialog { max-width: 860px; margin: 1.5rem auto; pointer-events: auto; }
+        .modal .btn-close, .modal-backdrop { display: none; }
+        .project-card, .vol-card { display: none; }
+        [data-bs-toggle="collapse"], [data-bs-toggle="modal"] { display: none !important; }
+        .hero-fx, .card-fx, .scroll-to-top { display: none; }
+      </style>
+    </noscript>
   </head>
   <body id="page-top">
-    <!-- Navigation-->
-    <nav
-      class="navbar navbar-expand-lg bg-secondary text-uppercase fixed-top"
-      id="mainNav"
-    >
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-xl fixed-top pixel-navbar" id="mainNav" aria-label="Main navigation">
       <div class="container">
-        <a class="navbar-brand js-scroll-trigger" href="#page-top"
-          >Vijeth P H</a
-        >
+        <a class="navbar-brand" href="#page-top">Vijeth P H</a>
         <button
-          class="navbar-toggler navbar-toggler-right text-uppercase font-weight-bold bg-primary text-white rounded"
+          class="navbar-toggler"
           type="button"
-          data-toggle="collapse"
-          data-target="#navbarResponsive"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarResponsive"
           aria-controls="navbarResponsive"
           aria-expanded="false"
-          aria-label="Toggle navigation"
         >
-          Menu
-          <i class="fas fa-bars"></i>
+          <i class="fa-solid fa-bars" aria-hidden="true"></i><span>Menu</span>
         </button>
         <div class="collapse navbar-collapse" id="navbarResponsive">
-          <ul class="navbar-nav ml-auto">
-            <li class="nav-item mx-0 mx-lg-1">
-              <a
-                class="nav-link py-3 px-0 px-lg-3 rounded js-scroll-trigger"
-                href="#portfolio"
-                >Projects</a
-              >
-            </li>
-            <li class="nav-item mx-0 mx-lg-1">
-              <a
-                class="nav-link py-3 px-0 px-lg-3 rounded js-scroll-trigger"
-                href="#about"
-                >About</a
-              >
-            </li>
-            <li class="nav-item mx-0 mx-lg-1">
-              <a
-                class="nav-link py-3 px-0 px-lg-3 rounded js-scroll-trigger"
-                href="#skills"
-                >Skills</a
-              >
-            </li>
-            <li class="nav-item mx-0 mx-lg-1">
-              <a
-                class="nav-link py-3 px-0 px-lg-3 rounded js-scroll-trigger"
-                href="#contact"
-                >Contact</a
-              >
-            </li>
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#achievements">Awards</a></li>
+            <li class="nav-item"><a class="nav-link" href="#volunteering">Volunteering</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
           </ul>
         </div>
       </div>
     </nav>
-    <!-- Masthead-->
-    <header class="masthead bg-primary text-white text-center">
-      <div class="container d-flex align-items-center flex-column">
-        <!-- Masthead Avatar Image-->
-        <img
-          class="masthead-avatar mb-5"
-          src="assets/img/avataaars.svg"
-          alt="Icon"
-        />
-        <!-- Masthead Heading-->
-        <h1 class="masthead-heading text-uppercase mb-0">Vijeth P H</h1>
-        <!-- Icon Divider-->
-        <div class="divider-custom divider-light">
-          <div class="divider-custom-line"></div>
-          <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-          <div class="divider-custom-line"></div>
-        </div>
-        <!-- Masthead Subheading-->
-        <p class="masthead-subheading font-weight-light mb-0">
-          Full Stack Developer - Technophile - Linux Aficionado
-        </p>
-      </div>
-    </header>
-    <!-- Portfolio Section-->
-    <section class="page-section portfolio" id="portfolio">
-      <div class="container">
-        <!-- Portfolio Section Heading-->
-        <h2
-          class="page-section-heading text-center text-uppercase text-secondary mb-0"
-        >
-          Projects
-        </h2>
-        <!-- Icon Divider-->
-        <div class="divider-custom">
-          <div class="divider-custom-line"></div>
-          <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-          <div class="divider-custom-line"></div>
-        </div>
-        <!-- Portfolio Grid Items-->
-        <div class="row justify-content-center">
-          <!-- Portfolio Item 1-->
-          <div class="col-md-6 col-lg-4 mb-5">
-            <div
-              class="portfolio-item mx-auto"
-              data-toggle="modal"
-              data-target="#portfolioModal1"
-            >
-              <div
-                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100"
-              >
-                <div
-                  class="portfolio-item-caption-content text-center text-white"
-                >
-                  <i class="fa fa-info-circle fa-3x"></i>
-                  <p>FeedHub</p>
-                </div>
-              </div>
-              <img
-                class="img-fluid"
-                src="assets/img/portfolio/feedhublogo.png"
-                alt="FeedHub"
-              />
-            </div>
-          </div>
-          <!-- Portfolio Item 2-->
-          <div class="col-md-6 col-lg-4 mb-5">
-            <div
-              class="portfolio-item mx-auto"
-              data-toggle="modal"
-              data-target="#portfolioModal2"
-            >
-              <div
-                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100"
-              >
-                <div
-                  class="portfolio-item-caption-content text-center text-white"
-                >
-                  <i class="fa fa-info-circle fa-3x"></i>
-                  <p>PlacementCell</p>
-                </div>
-              </div>
-              <img
-                class="img-fluid"
-                src="assets/img/portfolio/placementcelllogo.png"
-                alt="PlacementCell"
-              />
-            </div>
-          </div>
-          <!-- Portfolio Item 3-->
-          <div class="col-md-6 col-lg-4 mb-5">
-            <div
-              class="portfolio-item mx-auto"
-              data-toggle="modal"
-              data-target="#portfolioModal3"
-            >
-              <div
-                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100"
-              >
-                <div
-                  class="portfolio-item-caption-content text-center text-white"
-                >
-                  <i class="fa fa-info-circle fa-3x"></i>
-                  <p>LedgerCoin</p>
-                </div>
-              </div>
-              <img
-                class="img-fluid"
-                src="assets/img/portfolio/blockchain.png"
-                alt="LedgerCoin"
-              />
-            </div>
-          </div>
-          <!-- Portfolio Item 4-->
-          <div class="col-md-6 col-lg-4 mb-5">
-            <div
-              class="portfolio-item mx-auto"
-              data-toggle="modal"
-              data-target="#portfolioModal4"
-            >
-              <div
-                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100"
-              >
-                <div
-                  class="portfolio-item-caption-content text-center text-white"
-                >
-                  <i class="fa fa-info-circle fa-3x"></i>
-                  <p>Cinematics</p>
-                </div>
-              </div>
-              <img
-                class="img-fluid"
-                src="assets/img/portfolio/movie.jpg"
-                alt="Cinematics"
-              />
-            </div>
-          </div>
-          <!-- Portfolio Item 5-->
-          <div class="col-md-6 col-lg-4 mb-5">
-            <div
-              class="portfolio-item mx-auto"
-              data-toggle="modal"
-              data-target="#portfolioModal5"
-            >
-              <div
-                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100"
-              >
-                <div
-                  class="portfolio-item-caption-content text-center text-white"
-                >
-                  <i class="fa fa-info-circle fa-3x"></i>
-                  <p>SocketChat</p>
-                </div>
-              </div>
-              <img
-                class="img-fluid"
-                src="assets/img/portfolio/messages.jpg"
-                alt="SocketChat"
-              />
-            </div>
-          </div>
-          <!-- Portfolio Item 6-->
-          <div class="col-md-6 col-lg-4 mb-5">
-            <div
-              class="portfolio-item mx-auto"
-              data-toggle="modal"
-              data-target="#portfolioModal6"
-            >
-              <div
-                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100"
-              >
-                <div
-                  class="portfolio-item-caption-content text-center text-white"
-                >
-                  <i class="fa fa-info-circle fa-3x"></i>
-                  <p>Insight</p>
-                </div>
-              </div>
-              <img
-                class="img-fluid"
-                src="assets/img/portfolio/eye.png"
-                alt="Insight"
-              />
-            </div>
-          </div>
-          <!-- Portfolio Item 7-->
-          <div class="col-md-6 col-lg-4 mb-5 mb-lg-0">
-            <div
-              class="portfolio-item mx-auto"
-              data-toggle="modal"
-              data-target="#portfolioModal7"
-            >
-              <div
-                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100"
-              >
-                <div
-                  class="portfolio-item-caption-content text-center text-white"
-                >
-                  <i class="fa fa-info-circle fa-3x"></i>
-                  <p>Credit Card Validation</p>
-                </div>
-              </div>
-              <img
-                class="img-fluid"
-                src="assets/img/portfolio/creditcard.jpg"
-                alt="Credit Card Validation"
-              />
-            </div>
-          </div>
 
-          <!-- Portfolio Item 8-->
-          <div class="col-md-6 col-lg-4 mb-5 mb-md-0">
-            <div
-              class="portfolio-item mx-auto"
-              data-toggle="modal"
-              data-target="#portfolioModal8"
-            >
-              <div
-                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100"
-              >
-                <div
-                  class="portfolio-item-caption-content text-center text-white"
-                >
-                  <i class="fa fa-info-circle fa-3x"></i>
-                  <p>Barcode Scanner</p>
-                </div>
+    <main id="main" tabindex="-1">
+      <!-- Hero -->
+      <header class="masthead" id="home">
+        <img class="hero-bg" src="assets/img/hero.png" alt="" width="960" height="540" aria-hidden="true" fetchpriority="high">
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <canvas id="heroFx" class="hero-fx" aria-hidden="true"></canvas>
+        <div class="container hero-content">
+          <!-- @resume:hero -->
+<img class="px-avatar" src="assets/img/avatar.png" alt="Pixel art portrait of Vijeth P H" width="128" height="128">
+          <h1 class="masthead-heading">Vijeth P H</h1>
+          <div class="px-divider px-divider--small" aria-hidden="true">
+            <span class="px-line"></span>
+            <svg class="px-star" viewBox="0 0 9 9" width="22" height="22" shape-rendering="crispEdges" fill="currentColor"><path d="M4 0h1v9H4zM0 4h9v1H0zM3 1h3v1H3zM1 3h7v1H1zM1 5h7v1H1zM3 7h3v1H3zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z"/></svg>
+            <span class="px-line"></span>
+          </div>
+          <p class="masthead-subheading">Full Stack Developer - Technophile - Linux Aficionado</p>
+<!-- /@resume:hero -->
+        </div>
+      </header>
+
+      <!-- About: edit the text below directly in this file -->
+      <section class="page-section page-section--tinted" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <h2 class="section-heading text-center" id="about-heading">About</h2>
+          <div class="px-divider" aria-hidden="true">
+            <span class="px-line"></span>
+            <svg class="px-star" viewBox="0 0 9 9" width="22" height="22" shape-rendering="crispEdges" fill="currentColor"><path d="M4 0h1v9H4zM0 4h9v1H0zM3 1h3v1H3zM1 3h7v1H1zM1 5h7v1H1zM3 7h3v1H3zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z"/></svg>
+            <span class="px-line"></span>
+          </div>
+          <div class="row g-4 justify-content-center">
+            <div class="col-lg-7 about-original">
+              <p class="lead">
+                I am a student at University College Dublin, pursuing an MSc in Computer Science. Previously, I worked as a Senior Software Engineer at Cimpress. I hold a Bachelor of Engineering degree in Computer Science from RNS Institute of Technology.
+              </p>
+              <p class="lead">
+                My interests include web development, tackling programming problems, and exploring new technologies.
+              </p>
+              <p class="lead">
+                When I am not coding, I love playing instrumental music with my keyboard, drawing, playing badminton and solving crossword puzzles.
+              </p>
+              <p class="lead">
+                This portfolio showcases the projects I have completed, and I would appreciate any feedback you may have.
+              </p>
+              <p class="lead">
+                Additionally, this website is a Progressive Web App (PWA), allowing you to install it as an app on your device and view it offline. Simply select the 'Add to Home Screen' option in your browser to get started.
+              </p>
+              <div class="about-actions mt-4">
+                <a class="btn btn-primary btn-lg" href="https://github.com/vijethph" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i><span>My Repos at GitHub</span>
+                </a>
+                <a class="btn btn-outline-light btn-lg" href="https://vijethph.github.io/ruminations" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-newspaper" aria-hidden="true"></i><span>My Personal Blog</span>
+                </a>
               </div>
-              <img
-                class="img-fluid"
-                src="assets/img/portfolio/barcode.jpg"
-                alt="Barcode Scanner"
-              />
+            </div>
+            <div class="col-lg-5">
+              <div class="px-panel px-card h-100">
+                <h3 class="px-card-title">Hobbies</h3>
+                <!-- @resume:interests -->
+<div class="mt-3">
+            <p class="px-role">Sports</p>
+            <div class="px-chips">
+              <span class="px-chip">Badminton</span>
+              <span class="px-chip">Cricket</span>
+              <span class="px-chip">Padel</span>
             </div>
           </div>
-
-          <!-- Portfolio Item 9-->
-          <div class="col-md-6 col-lg-4">
-            <div
-              class="portfolio-item mx-auto"
-              data-toggle="modal"
-              data-target="#portfolioModal9"
-            >
-              <div
-                class="portfolio-item-caption d-flex align-items-center justify-content-center h-100 w-100"
-              >
-                <div
-                  class="portfolio-item-caption-content text-center text-white"
-                >
-                  <i class="fa fa-info-circle fa-3x"></i>
-                  <p>Covid-19 Stats App</p>
-                </div>
+          <div class="mt-3">
+            <p class="px-role">Music</p>
+            <div class="px-chips">
+              <span class="px-chip">Keyboard</span>
+            </div>
+          </div>
+          <div class="mt-3">
+            <p class="px-role">Digital Content</p>
+            <div class="px-chips">
+              <span class="px-chip">Movies</span>
+              <span class="px-chip">TV Shows</span>
+              <span class="px-chip">Anime</span>
+              <span class="px-chip">Video Games</span>
+            </div>
+          </div>
+          <div class="mt-3">
+            <p class="px-role">Books</p>
+            <div class="px-chips">
+              <span class="px-chip">Thriller Novels</span>
+              <span class="px-chip">Manga</span>
+              <span class="px-chip">Comics</span>
+            </div>
+          </div>
+<!-- /@resume:interests -->
               </div>
-              <img
-                class="img-fluid"
-                src="assets/img/portfolio/virus.png"
-                alt="Covid-19 Stats App"
-              />
             </div>
           </div>
         </div>
-      </div>
-    </section>
-    <!-- About Section-->
-    <section class="page-section bg-primary text-white mb-0" id="about">
-      <div class="container">
-        <!-- About Section Heading-->
-        <h2 class="page-section-heading text-center text-uppercase text-white">
-          About
-        </h2>
-        <!-- Icon Divider-->
-        <div class="divider-custom divider-light">
-          <div class="divider-custom-line"></div>
-          <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-          <div class="divider-custom-line"></div>
-        </div>
-        <!-- About Section Content-->
-        <div class="row">
-          <div class="col-lg-4 ml-auto">
-            <p class="lead">
-             I am a student at University College Dublin, pursuing an MSc in Computer Science. Previously, I worked as a Senior Software Engineer at Cimpress. I hold a Bachelor of Engineering degree in Computer Science from RNS Institute of Technology. <br /><br />My interests include web development, tackling programming problems, and exploring new technologies.<br /><br />
-              When I am not coding, I love playing instrumental music with my
-              keyboard, drawing, playing badminton and solving crossword puzzles.
-            </p>
-          </div>
-          <div class="col-lg-4 mr-auto">
-            <p class="lead">
-              This portfolio showcases the projects I have completed, and I would appreciate any feedback you may have. <br /><br />Additionally, this website is a Progressive Web App (PWA), allowing you to install it as an app on your device and view it offline. Simply select the 'Add to Home Screen' option in your browser to get started.
-            </p>
-          </div>
-        </div>
-        <!-- About Section Button-->
-        <div class="text-center mt-4">
-          <a
-            class="btn btn-xl btn-outline-light m-1"
-            href="https://github.com/vijethph"
-          >
-            <i class="fab fa-github mr-2 fa-lg"></i>
-            My Repos at GitHub
-          </a>
-          <a
-            class="btn btn-xl btn-outline-light m-1"
-            href="https://vijethph.github.io/ruminations"
-          >
-            <i class="far fa-newspaper mr-2 fa-lg"></i>
-            My Personal Blog
-          </a>
-        </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Skills Section-->
-    <section class="page-section bg-primary text-white mb-0" id="skills">
-      <div class="container">
-        <!-- About Section Heading-->
-        <h2 class="page-section-heading text-center text-uppercase text-white">
-          Skills
-        </h2>
-        <!-- Icon Divider-->
-        <div class="divider-custom divider-light">
-          <div class="divider-custom-line"></div>
-          <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-          <div class="divider-custom-line"></div>
-        </div>
-        <!-- Skills Content-->
-        <div class="row">
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-cplusplus-plain text-white"></i>
-              <p class="text-center text-white">C++</p>
-            </div>
+      <!-- Projects -->
+      <section class="page-section" id="projects" aria-labelledby="projects-heading">
+        <span id="portfolio" class="px-anchor-alias" aria-hidden="true"></span>
+        <div class="container">
+          <h2 class="section-heading text-center" id="projects-heading">Projects</h2>
+          <div class="px-divider" aria-hidden="true">
+            <span class="px-line"></span>
+            <svg class="px-star" viewBox="0 0 9 9" width="22" height="22" shape-rendering="crispEdges" fill="currentColor"><path d="M4 0h1v9H4zM0 4h9v1H0zM3 1h3v1H3zM1 3h7v1H1zM1 5h7v1H1zM3 7h3v1H3zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z"/></svg>
+            <span class="px-line"></span>
           </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="fab fa-python fa-2x text-white"></i>
-              <p class="text-center text-white">Python</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="fab fa-java fa-2x text-white"></i>
-              <p class="text-center text-white">Java</p>
-            </div>
-          </div>
+          <!-- @resume:projects -->
+<div class="row g-4 justify-content-center">
 
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-go-original-wordmark text-white"></i>
-              <p class="text-center text-white">Go</p>
-            </div>
-          </div>
-
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="fab fa-git-alt fa-2x text-white"></i>
-              <p class="text-center text-white">Git</p>
-            </div>
-          </div>
-
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="fab fa-html5 fa-2x text-white"></i>
-              <p class="text-center text-white">HTML5</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="fab fa-css3-alt fa-2x text-white"></i>
-              <p class="text-center text-white">CSS3</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="fab fa-js fa-2x text-white"></i>
-              <p class="text-center text-white">JavaScript</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-typescript-plain text-white"></i>
-              <p class="text-center text-white">TypeScript</p>
-            </div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="fab fa-node fa-2x text-white"></i>
-              <p class="text-center text-white">Node.js</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-express-original text-white"></i>
-              <p class="text-center text-white">ExpressJS</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="fab fa-react fa-2x text-white"></i>
-              <p class="text-center text-white">ReactJS</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="fab fa-vuejs fa-2x text-white"></i>
-              <p class="text-center text-white">VueJS</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="fab fa-windows fa-2x text-white"></i>
-              <p class="text-center text-white">Windows</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="fab fa-linux fa-2x text-white"></i>
-              <p class="text-center text-white">Linux</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-flutter-plain text-white"></i>
-              <p class="text-center text-white">Flutter</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-dart-plain text-white"></i>
-              <p class="text-center text-white">Dart</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-terraform-plain text-white"></i>
-              <p class="text-center text-white">Terraform</p>
-            </div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-postgresql-plain text-white"></i>
-              <p class="text-center text-white">PostgreSQL</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-dynamodb-plain text-white"></i>
-              <p class="text-center text-white">DynamoDB</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-mongodb-plain text-white"></i>
-              <p class="text-center text-white">MongoDB</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-amazonwebservices-plain-wordmark text-white"></i>
-              <p class="text-center text-white">AWS</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-gitlab-plain text-white"></i>
-              <p class="text-center text-white">GitLab CI</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <img
-                height="36"
-                width="36"
-                class="custom-svg-invert"
-                src="/assets/img/thymeleaf.svg"
-                alt="Thymeleaf"
-              />
-              <p class="text-center text-white">Thymeleaf</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <img
-                height="32"
-                width="32"
-                class="custom-svg-invert"
-                src="/assets/img/microsoftazure.svg"
-                alt="Microsoft Azure"
-              />
-              <p class="text-center text-white">Microsoft Azure</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <img
-                height="32"
-                width="32"
-                class="custom-svg-invert"
-                src="/assets/img/githubactions.svg"
-                alt="GitHub Actions"
-              />
-              <p class="text-center text-white">GitHub Actions</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-docker-plain text-white"></i>
-              <p class="text-center text-white">Docker</p>
-            </div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <img
-                height="36"
-                width="36"
-                class="custom-svg-invert"
-                src="/assets/img/tensorflow.svg"
-                alt="TensorFlow"
-              />
-              <p class="text-center text-white">TensorFlow</p>
-            </div>
-          </div>
-
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="devicon-android-plain text-white"></i>
-              <p class="text-center text-white">Android</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <i class="fab fa-markdown fa-2x text-white"></i>
-              <p class="text-center text-white">Markdown</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <img
-                height="36"
-                width="36"
-                class="custom-svg-invert"
-                src="/assets/img/opencv.svg"
-                alt="OpenCV"
-              />
-              <p class="text-center text-white">OpenCV</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <img
-                height="36"
-                width="36"
-                class="custom-svg-invert"
-                src="/assets/img/hibernate.svg"
-                alt="Hibernate"
-              />
-              <p class="text-center text-white">Hibernate</p>
-            </div>
-          </div>
-          <div class="col m-1">
-            <div class="row skills-item text-center">
-              <img
-                height="36"
-                width="36"
-                class="custom-svg-invert"
-                src="/assets/img/socket-dot-io.svg"
-                alt="SocketIO"
-              />
-              <p class="text-center text-white">SocketIO</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section-->
-    <section class="page-section" id="contact">
-      <div class="container">
-        <!-- Contact Section Heading-->
-        <h2
-          class="page-section-heading text-center text-uppercase text-secondary mb-0"
-        >
-          Get In Touch
-        </h2>
-        <!-- Icon Divider-->
-        <div class="divider-custom">
-          <div class="divider-custom-line"></div>
-          <div class="divider-custom-icon"><i class="fas fa-star"></i></div>
-          <div class="divider-custom-line"></div>
-        </div>
-        <!-- Contact Section Form-->
-        <div class="row">
-          <div class="col-lg-8 mx-auto">
-            <!-- To configure the contact form email address, go to mail/contact_me.php and update the email address in the PHP file on line 19.-->
-            <form
-              action="https://api.staticforms.xyz/submit"
-              method="post"
-              id="contactForm"
-              name="sentMessage"
-              novalidate="novalidate"
-            >
-              <div class="mb-3">
-                <label for="name">Name</label>
-                <div class="input-group input-group-lg">
-                  <div class="input-group-prepend">
-                    <span class="input-group-text"
-                      ><i class="fas fa-user"></i
-                    ></span>
-                  </div>
-                  <input
-                    class="form-control"
-                    id="name"
-                    type="text"
-                    placeholder="Name"
-                    required="required"
-                    data-validation-required-message="Please enter your name."
-                  />
-                  <p class="help-block text-danger"></p>
-                </div>
-              </div>
-
-              <div class="mb-3">
-                <label for="email">Email Address</label>
-                <div class="input-group input-group-lg">
-                  <div class="input-group-prepend">
-                    <span class="input-group-text"
-                      ><i class="fas fa-envelope"></i
-                    ></span>
-                  </div>
-                  <input
-                    class="form-control"
-                    id="email"
-                    type="email"
-                    placeholder="Email Address"
-                    required="required"
-                    data-validation-required-message="Please enter your email address."
-                  />
-                  <p class="help-block text-danger"></p>
-                </div>
-              </div>
-
-              <div class="mb-3">
-                <label for="phone">Phone Number</label>
-                <div class="input-group input-group-lg">
-                  <div class="input-group-prepend">
-                    <span class="input-group-text"
-                      ><i class="fas fa-phone-alt"></i
-                    ></span>
-                  </div>
-                  <input
-                    class="form-control"
-                    id="phone"
-                    type="tel"
-                    placeholder="Phone Number"
-                    required="required"
-                    data-validation-required-message="Please enter your phone number."
-                  />
-                  <p class="help-block text-danger"></p>
-                </div>
-              </div>
-
-              <div class="mb-3">
-                <label for="address">Message</label>
-                <div class="input-group input-group-lg">
-                  <textarea
-                    class="form-control"
-                    id="message"
-                    rows="5"
-                    placeholder="Message"
-                    required="required"
-                    data-validation-required-message="Please enter a message."
-                  ></textarea>
-                  <p class="help-block text-danger"></p>
-                </div>
-              </div>
-              <br />
-              <input
-                type="hidden"
-                name="accessKey"
-                id="accessKey"
-                value="673b0a21-0515-45f9-b56b-66d65e131e7b"
-              />
-              <!-- If we receive data in this field submission will be ignored -->
-              <input type="text" name="honeypot" id="honeypot" class="honeypot" />
-              <!-- Optional -->
-
-              <div id="success"></div>
+            <div class="col-md-6 col-lg-4">
               <button
-                class="btn btn-primary btn-xl"
-                id="sendMessageButton"
-                type="submit"
+                type="button"
+                class="project-card h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal1"
               >
-                Send <i class="fas fa-paper-plane"></i>
+                <img class="project-cover" src="assets/img/covers/aegis.png" alt="" width="480" height="320" loading="lazy" decoding="async">
+                <span class="project-title">AEGIS (Adaptive Exam Guardian and Integrity System)</span>
+                <span class="project-meta">Python, FastAPI, SQLAlchemy, PostgreSQL</span>
               </button>
-            </form>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <button
+                type="button"
+                class="project-card h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal2"
+              >
+                <img class="project-cover" src="assets/img/covers/sentinel-breach.png" alt="" width="480" height="320" loading="lazy" decoding="async">
+                <span class="project-title">Sentinel Breach</span>
+                <span class="project-meta">Unity, C#, Cinemachine, Windows</span>
+              </button>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <button
+                type="button"
+                class="project-card h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal3"
+              >
+                <img class="project-cover" src="assets/img/covers/bombscape.png" alt="" width="480" height="320" loading="lazy" decoding="async">
+                <span class="project-title">Bombscape</span>
+                <span class="project-meta">Java, Swing (Java 2D), Maven, JUnit</span>
+              </button>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <button
+                type="button"
+                class="project-card h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal4"
+              >
+                <img class="project-cover" src="assets/img/covers/the-mole.png" alt="" width="480" height="320" loading="lazy" decoding="async">
+                <span class="project-title">The Mole</span>
+                <span class="project-meta">Unity, C#, Cinemachine, Rigidbody2D</span>
+              </button>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <button
+                type="button"
+                class="project-card h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal5"
+              >
+                <img class="project-cover" src="assets/img/covers/navflux.png" alt="" width="480" height="320" loading="lazy" decoding="async">
+                <span class="project-title">Navflux</span>
+                <span class="project-meta">Apache Kafka, Spark, HBase, Redis</span>
+              </button>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <button
+                type="button"
+                class="project-card h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal6"
+              >
+                <img class="project-cover" src="assets/img/covers/ar-adblocker.png" alt="" width="480" height="320" loading="lazy" decoding="async">
+                <span class="project-title">Augmented Reality Ad Blocker</span>
+                <span class="project-meta">Unity, C#, .NET framework, Blender</span>
+              </button>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <button
+                type="button"
+                class="project-card h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal7"
+              >
+                <img class="project-cover" src="assets/img/covers/mediflow.png" alt="" width="480" height="320" loading="lazy" decoding="async">
+                <span class="project-title">MediFlow</span>
+                <span class="project-meta">FastAPI, Postgres, MongoDB, RabbitMQ</span>
+              </button>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <button
+                type="button"
+                class="project-card h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal8"
+              >
+                <img class="project-cover" src="assets/img/covers/weatherforge.png" alt="" width="480" height="320" loading="lazy" decoding="async">
+                <span class="project-title">WeatherForge</span>
+                <span class="project-meta">Ruby, Rails, PostGIS, Hotwire</span>
+              </button>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <button
+                type="button"
+                class="project-card h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal9"
+              >
+                <img class="project-cover" src="assets/img/covers/insight.png" alt="" width="480" height="320" loading="lazy" decoding="async">
+                <span class="project-title">Insight</span>
+                <span class="project-meta">Flutter, Python, Flask, Sumy</span>
+              </button>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <button
+                type="button"
+                class="project-card h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal10"
+              >
+                <img class="project-cover" src="assets/img/covers/feedhub.png" alt="" width="480" height="320" loading="lazy" decoding="async">
+                <span class="project-title">FeedHub</span>
+                <span class="project-meta">Vue.js Framework, Firebase Auth, Firestore DB, Azure Functions</span>
+              </button>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <button
+                type="button"
+                class="project-card h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal11"
+              >
+                <img class="project-cover" src="assets/img/covers/placementcell.png" alt="" width="480" height="320" loading="lazy" decoding="async">
+                <span class="project-title">PlacementCell</span>
+                <span class="project-meta">MongoDB, Express and React Frameworks, Node.js runtime</span>
+              </button>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <button
+                type="button"
+                class="project-card h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#projectModal12"
+              >
+                <img class="project-cover" src="assets/img/covers/cinematics.png" alt="" width="480" height="320" loading="lazy" decoding="async">
+                <span class="project-title">Cinematics</span>
+                <span class="project-meta">Spring Framework, Hibernate ORM, Java, PostgreSQL DB as backend</span>
+              </button>
+            </div>
+          </div>
+<!-- /@resume:projects -->
+        </div>
+      </section>
 
+      <!-- Experience -->
+      <section class="page-section page-section--tinted" id="experience" aria-labelledby="experience-heading">
+        <div class="container">
+          <h2 class="section-heading text-center" id="experience-heading">Experience</h2>
+          <div class="px-divider" aria-hidden="true">
+            <span class="px-line"></span>
+            <svg class="px-star" viewBox="0 0 9 9" width="22" height="22" shape-rendering="crispEdges" fill="currentColor"><path d="M4 0h1v9H4zM0 4h9v1H0zM3 1h3v1H3zM1 3h7v1H1zM1 5h7v1H1zM3 7h3v1H3zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z"/></svg>
+            <span class="px-line"></span>
+          </div>
+          <!-- @resume:experience -->
+<ol class="px-timeline">
+
+              <li class="px-timeline-item reveal">
+                <article class="px-panel px-card exp-card" data-target-modal="#expModal1">
+                  <h3 class="px-card-title">Qualcomm</h3>
+                  <p class="px-role">Senior Software Engineer</p>
+                  <span class="px-date">Jun 2025 - Present</span>
+                  <p class="px-summary mt-3">Working as a Senior Software Engineer at Qualcomm, where I am involved in building observability solutions for data center AI infrastructure</p>
+                  <button type="button" class="btn btn-primary btn-sm exp-open" data-bs-toggle="modal" data-bs-target="#expModal1">
+                    Details
+                  </button>
+                </article>
+              </li>
+              <li class="px-timeline-item reveal">
+                <article class="px-panel px-card exp-card" data-target-modal="#expModal2">
+                  <h3 class="px-card-title">eBay</h3>
+                  <p class="px-role">Software Engineer Intern - Cloud DB and Storage</p>
+                  <span class="px-date">May 2025 - Jun 2025</span>
+                  <p class="px-summary mt-3">Worked as a Software Engineer Intern at eBay, where I was involved in implementing multi-tenant support for a graph database</p>
+                  <button type="button" class="btn btn-primary btn-sm exp-open" data-bs-toggle="modal" data-bs-target="#expModal2">
+                    Details
+                  </button>
+                </article>
+              </li>
+              <li class="px-timeline-item reveal">
+                <article class="px-panel px-card exp-card" data-target-modal="#expModal3">
+                  <h3 class="px-card-title">Cimpress</h3>
+                  <p class="px-role">Senior Software Engineer</p>
+                  <span class="px-date">Jan 2023 - Aug 2025</span>
+                  <p class="px-summary mt-3">Worked as a Senior Software Engineer at Cimpress, where I was involved in the development of various projects related to data engineering and cloud computing</p>
+                  <button type="button" class="btn btn-primary btn-sm exp-open" data-bs-toggle="modal" data-bs-target="#expModal3">
+                    Details
+                  </button>
+                </article>
+              </li>
+              <li class="px-timeline-item reveal">
+                <article class="px-panel px-card exp-card" data-target-modal="#expModal4">
+                  <h3 class="px-card-title">Cimpress</h3>
+                  <p class="px-role">Software Engineer</p>
+                  <span class="px-date">Aug 2021 - Dec 2022</span>
+                  <p class="px-summary mt-3">Worked as a Software Engineer at Cimpress, where I was involved in the development of various projects related to data engineering and cloud computing</p>
+                  <button type="button" class="btn btn-primary btn-sm exp-open" data-bs-toggle="modal" data-bs-target="#expModal4">
+                    Details
+                  </button>
+                </article>
+              </li>
+              <li class="px-timeline-item reveal">
+                <article class="px-panel px-card exp-card" data-target-modal="#expModal5">
+                  <h3 class="px-card-title">Sahu Technologies</h3>
+                  <p class="px-role">Web Developer Intern</p>
+                  <span class="px-date">Aug 2020 - Aug 2020</span>
+                  <p class="px-summary mt-3">Worked as a Web Developer Intern at Sahu Technologies, where I was involved in the development of various web applications</p>
+                  <button type="button" class="btn btn-primary btn-sm exp-open" data-bs-toggle="modal" data-bs-target="#expModal5">
+                    Details
+                  </button>
+                </article>
+              </li>
+              <li class="px-timeline-item reveal">
+                <article class="px-panel px-card exp-card" data-target-modal="#expModal6">
+                  <h3 class="px-card-title">e-flip Magazine</h3>
+                  <p class="px-role">Mobile App Developer Intern</p>
+                  <span class="px-date">Jun 2020 - Jun 2020</span>
+                  <p class="px-summary mt-3">Worked as a Mobile App Developer Intern at e-flip Magazine, where I was involved in the development of a mobile application for the magazine</p>
+                  <button type="button" class="btn btn-primary btn-sm exp-open" data-bs-toggle="modal" data-bs-target="#expModal6">
+                    Details
+                  </button>
+                </article>
+              </li>
+              <li class="px-timeline-item reveal">
+                <article class="px-panel px-card exp-card" data-target-modal="#expModal7">
+                  <h3 class="px-card-title">Verzeo</h3>
+                  <p class="px-role">Intern</p>
+                  <span class="px-date">Apr 2020 - May 2020</span>
+                  <p class="px-summary mt-3">Worked as an Intern at Verzeo, where I was involved in various projects related to data analysis and machine learning</p>
+                  <button type="button" class="btn btn-primary btn-sm exp-open" data-bs-toggle="modal" data-bs-target="#expModal7">
+                    Details
+                  </button>
+                </article>
+              </li>
+            </ol>
+<!-- /@resume:experience -->
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section class="page-section" id="education" aria-labelledby="education-heading">
+        <div class="container">
+          <h2 class="section-heading text-center" id="education-heading">Education</h2>
+          <div class="px-divider" aria-hidden="true">
+            <span class="px-line"></span>
+            <svg class="px-star" viewBox="0 0 9 9" width="22" height="22" shape-rendering="crispEdges" fill="currentColor"><path d="M4 0h1v9H4zM0 4h9v1H0zM3 1h3v1H3zM1 3h7v1H1zM1 5h7v1H1zM3 7h3v1H3zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z"/></svg>
+            <span class="px-line"></span>
+          </div>
+          <!-- @resume:education -->
+<div class="row g-4">
+
+              <div class="col-lg-4">
+                <article class="px-scroll h-100 reveal">
+                  <span class="px-scroll-icon" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
+                  <h3 class="px-scroll-title"><a href="https://www.ucd.ie/" target="_blank" rel="noopener">University College Dublin</a></h3>
+                  <p class="px-scroll-degree">Master, Computer Science</p>
+                  <p class="px-scroll-score">3.72 (First Class Honours)</p>
+                  <span class="px-date">Sep 2025 - Sep 2026</span>
+                  <ul class="px-scroll-courses"><li>Big Data Programming</li><li>Augmented and Virtual Reality</li><li>Distributed Systems</li><li>GIS Principles and Applications</li></ul>
+                </article>
+              </div>
+              <div class="col-lg-4">
+                <article class="px-scroll h-100 reveal">
+                  <span class="px-scroll-icon" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
+                  <h3 class="px-scroll-title"><a href="https://www.rnsit.ac.in/" target="_blank" rel="noopener">RNS Institute of Technology</a></h3>
+                  <p class="px-scroll-degree">Bachelor, Computer Science and Engineering</p>
+                  <p class="px-scroll-score">8.89 (First Class Honours with Distinction)</p>
+                  <span class="px-date">Jul 2017 - Jul 2021</span>
+                  <ul class="px-scroll-courses"><li>Cloud Computing</li><li>Artificial Intelligence</li><li>Data Mining and Warehousing</li><li>Computer Networking</li></ul>
+                </article>
+              </div>
+              <div class="col-lg-4">
+                <article class="px-scroll h-100 reveal">
+                  <span class="px-scroll-icon" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
+                  <h3 class="px-scroll-title"><a href="https://pu.pes.edu/" target="_blank" rel="noopener">PES Pre-University College</a></h3>
+                  <p class="px-scroll-degree">Pre-University, PCME - Electronics</p>
+                  <p class="px-scroll-score">96.66%</p>
+                  <span class="px-date">Jun 2015 - Jun 2017</span>
+                  <ul class="px-scroll-courses"><li>Physics</li><li>Chemistry</li><li>Mathematics</li><li>Electronics</li></ul>
+                </article>
+              </div>
+            </div>
+            <div class="px-h-timeline" aria-hidden="true"><span></span><span></span><span></span></div>
+<!-- /@resume:education -->
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section class="page-section page-section--tinted" id="certifications" aria-labelledby="certifications-heading">
+        <div class="container">
+          <h2 class="section-heading text-center" id="certifications-heading">Certifications</h2>
+          <div class="px-divider" aria-hidden="true">
+            <span class="px-line"></span>
+            <svg class="px-star" viewBox="0 0 9 9" width="22" height="22" shape-rendering="crispEdges" fill="currentColor"><path d="M4 0h1v9H4zM0 4h9v1H0zM3 1h3v1H3zM1 3h7v1H1zM1 5h7v1H1zM3 7h3v1H3zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z"/></svg>
+            <span class="px-line"></span>
+          </div>
+          <!-- @resume:certifications -->
+<div class="row g-4">
+
+              <div class="col-lg-4">
+                <div class="px-panel px-card h-100 text-center px-cert-card">
+                  <span class="px-cert-icon" aria-hidden="true"><i class="fa-brands fa-aws"></i></span>
+                  <h3 class="px-card-title mt-3"><a href="https://www.credly.com/badges/de880eec-8af6-487f-87d6-e3ce02e2e555/public_url" target="_blank" rel="noopener">AWS Certified Solutions Architect - Professional</a></h3>
+                  <p class="px-awarder mb-2">Amazon Web Services (AWS)</p>
+                  <span class="px-date">Nov 2023</span>
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="px-panel px-card h-100 text-center px-cert-card">
+                  <span class="px-cert-icon" aria-hidden="true"><i class="fa-brands fa-aws"></i></span>
+                  <h3 class="px-card-title mt-3"><a href="https://www.credly.com/badges/8df2eb5d-1e7a-4218-a5c7-40b2118e7610/public_url" target="_blank" rel="noopener">AWS Certified DevOps Engineer - Professional</a></h3>
+                  <p class="px-awarder mb-2">Amazon Web Services (AWS)</p>
+                  <span class="px-date">Jul 2023</span>
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="px-panel px-card h-100 text-center px-cert-card">
+                  <span class="px-cert-icon" aria-hidden="true"><i class="fa-brands fa-aws"></i></span>
+                  <h3 class="px-card-title mt-3"><a href="https://www.credly.com/badges/d0ea230f-f603-4d6a-a79d-d77bbedf7269/public_url" target="_blank" rel="noopener">AWS Certified Developer - Associate</a></h3>
+                  <p class="px-awarder mb-2">Amazon Web Services (AWS)</p>
+                  <span class="px-date">Jan 2023</span>
+                </div>
+              </div>
+            </div>
+<!-- /@resume:certifications -->
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="page-section" id="skills" aria-labelledby="skills-heading">
+        <div class="container">
+          <h2 class="section-heading text-center" id="skills-heading">Skills</h2>
+          <div class="px-divider" aria-hidden="true">
+            <span class="px-line"></span>
+            <svg class="px-star" viewBox="0 0 9 9" width="22" height="22" shape-rendering="crispEdges" fill="currentColor"><path d="M4 0h1v9H4zM0 4h9v1H0zM3 1h3v1H3zM1 3h7v1H1zM1 5h7v1H1zM3 7h3v1H3zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z"/></svg>
+            <span class="px-line"></span>
+          </div>
+          <!-- @resume:skills -->
+<div class="row g-4">
+
+              <div class="col-lg-7">
+                <div class="px-panel px-card h-100 reveal">
+                  <h3 class="px-card-title">Industry Knowledge</h3>
+                  <p class="px-level">Level: Intermediate</p>
+                  <div class="px-xp" role="img" aria-label="Industry Knowledge level: Intermediate">
+                    <span style="--xp:65%"></span>
+                  </div>
+                  <ul class="px-skill-list">
+                    <li class="px-chip"><i class="fa-solid fa-cubes" aria-hidden="true"></i><span>Microservices</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-arrows-spin" aria-hidden="true"></i><span>Continuous Integration and Continuous Delivery (CI/CD)</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-flask" aria-hidden="true"></i><span>Unit Testing</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-sitemap" aria-hidden="true"></i><span>Architecture Design</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-code-pull-request" aria-hidden="true"></i><span>Code Review</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i><span>Code Refactoring</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span>Full Stack Development</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-key" aria-hidden="true"></i><span>Identity and Access Management (IAM)</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i><span>Software Development Life Cycle (SDLC)</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-shapes" aria-hidden="true"></i><span>Design Patterns</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i><span>User Interface (UI) Design</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-cubes-stacked" aria-hidden="true"></i><span>Object-Oriented Programming (OOP)</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-lg-5">
+                <div class="px-panel px-card h-100 reveal">
+                  <h3 class="px-card-title">Interpersonal Skills</h3>
+                  <p class="px-level">Level: Intermediate</p>
+                  <div class="px-xp" role="img" aria-label="Interpersonal Skills level: Intermediate">
+                    <span style="--xp:65%"></span>
+                  </div>
+                  <ul class="px-skill-list">
+                    <li class="px-chip"><i class="fa-solid fa-people-arrows" aria-hidden="true"></i><span>Mentoring</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i><span>Problem Solving</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-brain" aria-hidden="true"></i><span>Analytical Reasoning</span></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="px-panel px-card h-100 reveal">
+                  <h3 class="px-card-title">Tools and Technologies</h3>
+                  <p class="px-level">Level: Intermediate</p>
+                  <div class="px-xp" role="img" aria-label="Tools and Technologies level: Intermediate">
+                    <span style="--xp:65%"></span>
+                  </div>
+                  <ul class="px-skill-list">
+                    <li class="px-chip"><i class="devicon-python-plain" aria-hidden="true"></i><span>Python</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-aws" aria-hidden="true"></i><span>Amazon Web Services (AWS)</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-git-alt" aria-hidden="true"></i><span>Git</span></li>
+                    <li class="px-chip"><i class="devicon-terraform-plain" aria-hidden="true"></i><span>Terraform</span></li>
+                    <li class="px-chip"><i class="devicon-docker-plain" aria-hidden="true"></i><span>Docker</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-database" aria-hidden="true"></i><span>SQL</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-node-js" aria-hidden="true"></i><span>Node.js</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-java" aria-hidden="true"></i><span>Java</span></li>
+                    <li class="px-chip"><i class="devicon-postgresql-plain" aria-hidden="true"></i><span>PostgreSQL</span></li>
+                    <li class="px-chip"><i class="devicon-mongodb-plain" aria-hidden="true"></i><span>MongoDB</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-react" aria-hidden="true"></i><span>React</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-star" aria-hidden="true"></i><span>HTML5</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-star" aria-hidden="true"></i><span>CSS3</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-js" aria-hidden="true"></i><span>JavaScript</span></li>
+                    <li class="px-chip"><i class="devicon-cplusplus-plain" aria-hidden="true"></i><span>C++</span></li>
+                    <li class="px-chip"><i class="devicon-go-plain" aria-hidden="true"></i><span>Go</span></li>
+                    <li class="px-chip"><i class="devicon-typescript-plain" aria-hidden="true"></i><span>TypeScript</span></li>
+                    <li class="px-chip"><i class="devicon-express-original" aria-hidden="true"></i><span>ExpressJS</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-vuejs" aria-hidden="true"></i><span>VueJS</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-windows" aria-hidden="true"></i><span>Windows</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-linux" aria-hidden="true"></i><span>Linux</span></li>
+                    <li class="px-chip"><i class="devicon-flutter-plain" aria-hidden="true"></i><span>Flutter</span></li>
+                    <li class="px-chip"><i class="devicon-dart-plain" aria-hidden="true"></i><span>Dart</span></li>
+                    <li class="px-chip"><i class="devicon-dynamodb-plain" aria-hidden="true"></i><span>DynamoDB</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-aws" aria-hidden="true"></i><span>AWS</span></li>
+                    <li class="px-chip"><i class="devicon-gitlab-plain" aria-hidden="true"></i><span>GitLab CI</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-leaf" aria-hidden="true"></i><span>Thymeleaf</span></li>
+                    <li class="px-chip"><i class="devicon-azure-plain" aria-hidden="true"></i><span>Microsoft Azure</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub Actions</span></li>
+                    <li class="px-chip"><i class="devicon-tensorflow-original" aria-hidden="true"></i><span>TensorFlow</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-android" aria-hidden="true"></i><span>Android</span></li>
+                    <li class="px-chip"><i class="fa-brands fa-markdown" aria-hidden="true"></i><span>Markdown</span></li>
+                    <li class="px-chip"><i class="devicon-opencv-plain" aria-hidden="true"></i><span>OpenCV</span></li>
+                    <li class="px-chip"><i class="devicon-hibernate-plain" aria-hidden="true"></i><span>Hibernate</span></li>
+                    <li class="px-chip"><i class="fa-solid fa-plug" aria-hidden="true"></i><span>SocketIO</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+<!-- /@resume:skills -->
+        </div>
+      </section>
+
+      <!-- Achievements -->
+      <section class="page-section page-section--tinted" id="achievements" aria-labelledby="achievements-heading">
+        <div class="container">
+          <h2 class="section-heading text-center" id="achievements-heading">Achievements</h2>
+          <div class="px-divider" aria-hidden="true">
+            <span class="px-line"></span>
+            <svg class="px-star" viewBox="0 0 9 9" width="22" height="22" shape-rendering="crispEdges" fill="currentColor"><path d="M4 0h1v9H4zM0 4h9v1H0zM3 1h3v1H3zM1 3h7v1H1zM1 5h7v1H1zM3 7h3v1H3zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z"/></svg>
+            <span class="px-line"></span>
+          </div>
+          <!-- @resume:achievements -->
+<div class="row g-3">
+
+              <div class="col-md-6 col-xl-4">
+                <div class="px-panel px-trophy h-100 reveal">
+                  <span class="px-trophy-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+                  <div>
+                    <h3 class="px-trophy-title">3rd place in Sustainability Website Design Competition</h3>
+                    <p class="px-awarder">UCD School of Computer Science</p>
+                    <span class="px-date">Sep 2026</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="px-panel px-trophy h-100 reveal">
+                  <span class="px-trophy-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+                  <div>
+                    <h3 class="px-trophy-title">2nd place in ServiceNow Code to Win Hackathon</h3>
+                    <p class="px-awarder">ServiceNow</p>
+                    <span class="px-date">Mar 2026</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="px-panel px-trophy h-100 reveal">
+                  <span class="px-trophy-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+                  <div>
+                    <h3 class="px-trophy-title">3rd place in UCD NetSoc Game Jam</h3>
+                    <p class="px-awarder">UCD Internet and Computer Science Society</p>
+                    <span class="px-date">Mar 2026</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="px-panel px-trophy h-100 reveal">
+                  <span class="px-trophy-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+                  <div>
+                    <h3 class="px-trophy-title">3nd place in UCD ElecSoc Makerthon</h3>
+                    <p class="px-awarder">UCD Electrical &amp; Electronic Engineering Society</p>
+                    <span class="px-date">Feb 2026</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="px-panel px-trophy h-100 reveal">
+                  <span class="px-trophy-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+                  <div>
+                    <h3 class="px-trophy-title">UCD Advantage Award</h3>
+                    <p class="px-awarder">University College Dublin</p>
+                    <span class="px-date">Jan 2026</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="px-panel px-trophy h-100 reveal">
+                  <span class="px-trophy-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+                  <div>
+                    <h3 class="px-trophy-title">3rd Prize in Student Challenge Collab</h3>
+                    <p class="px-awarder">UCD Innovation Academy</p>
+                    <span class="px-date">Sep 2025</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="px-panel px-trophy h-100 reveal">
+                  <span class="px-trophy-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+                  <div>
+                    <h3 class="px-trophy-title">3rd Prize in AWS GameDay Competition</h3>
+                    <p class="px-awarder">Cimpress</p>
+                    <span class="px-date">May 2025</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="px-panel px-trophy h-100 reveal">
+                  <span class="px-trophy-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+                  <div>
+                    <h3 class="px-trophy-title">2nd Prize in Snyk Fetch the Flag</h3>
+                    <p class="px-awarder">Cimpress</p>
+                    <span class="px-date">Nov 2023</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="px-panel px-trophy h-100 reveal">
+                  <span class="px-trophy-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+                  <div>
+                    <h3 class="px-trophy-title">1st Prize in Snyk Live Bug Bash</h3>
+                    <p class="px-awarder">Cimpress</p>
+                    <span class="px-date">Jul 2023</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="px-panel px-trophy h-100 reveal">
+                  <span class="px-trophy-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+                  <div>
+                    <h3 class="px-trophy-title">1st Prize in CodeFlix</h3>
+                    <p class="px-awarder">Google Developer Student Club RNSIT</p>
+                    <span class="px-date">Aug 2020</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="px-panel px-trophy h-100 reveal">
+                  <span class="px-trophy-icon" aria-hidden="true"><i class="fa-solid fa-trophy"></i></span>
+                  <div>
+                    <h3 class="px-trophy-title">1st Prize in Project Open House</h3>
+                    <p class="px-awarder">PES Pre-University College</p>
+                    <span class="px-date">Aug 2016</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+<!-- /@resume:achievements -->
+        </div>
+      </section>
+
+      <!-- Volunteering -->
+      <section class="page-section" id="volunteering" aria-labelledby="volunteering-heading">
+        <div class="container">
+          <h2 class="section-heading text-center" id="volunteering-heading">Volunteering</h2>
+          <div class="px-divider" aria-hidden="true">
+            <span class="px-line"></span>
+            <svg class="px-star" viewBox="0 0 9 9" width="22" height="22" shape-rendering="crispEdges" fill="currentColor"><path d="M4 0h1v9H4zM0 4h9v1H0zM3 1h3v1H3zM1 3h7v1H1zM1 5h7v1H1zM3 7h3v1H3zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z"/></svg>
+            <span class="px-line"></span>
+          </div>
+          <!-- @resume:volunteer -->
+<div class="row g-3">
+
+              <div class="col-6 col-md-4 col-xl-3">
+                <button type="button" class="vol-card h-100" data-bs-toggle="modal" data-bs-target="#volModal1">
+                  <span class="vol-org">Met Éireann</span>
+                  <span class="vol-pos">Volunteer Citizen Scientist</span>
+                </button>
+              </div>
+              <div class="col-6 col-md-4 col-xl-3">
+                <button type="button" class="vol-card h-100" data-bs-toggle="modal" data-bs-target="#volModal2">
+                  <span class="vol-org">UCD Circular</span>
+                  <span class="vol-pos">Sustainability Contributor</span>
+                </button>
+              </div>
+              <div class="col-6 col-md-4 col-xl-3">
+                <button type="button" class="vol-card h-100" data-bs-toggle="modal" data-bs-target="#volModal3">
+                  <span class="vol-org">Flossie and the Beach Cleaners</span>
+                  <span class="vol-pos">Community Volunteer</span>
+                </button>
+              </div>
+              <div class="col-6 col-md-4 col-xl-3">
+                <button type="button" class="vol-card h-100" data-bs-toggle="modal" data-bs-target="#volModal4">
+                  <span class="vol-org">eBay</span>
+                  <span class="vol-pos">Corporate Fundraiser</span>
+                </button>
+              </div>
+              <div class="col-6 col-md-4 col-xl-3">
+                <button type="button" class="vol-card h-100" data-bs-toggle="modal" data-bs-target="#volModal5">
+                  <span class="vol-org">UCD Harry Potter Society</span>
+                  <span class="vol-pos">Head of Ravenclaw House</span>
+                </button>
+              </div>
+              <div class="col-6 col-md-4 col-xl-3">
+                <button type="button" class="vol-card h-100" data-bs-toggle="modal" data-bs-target="#volModal6">
+                  <span class="vol-org">UCD Pelicon</span>
+                  <span class="vol-pos">Event Operations Assistant</span>
+                </button>
+              </div>
+            </div>
+            <div class="collapse" id="moreVolunteer">
+              <div class="row g-3 mt-1">
+
+              <div class="col-6 col-md-4 col-xl-3">
+                <button type="button" class="vol-card h-100" data-bs-toggle="modal" data-bs-target="#volModal7">
+                  <span class="vol-org">Movember</span>
+                  <span class="vol-pos">Student Fundraiser</span>
+                </button>
+              </div>
+              <div class="col-6 col-md-4 col-xl-3">
+                <button type="button" class="vol-card h-100" data-bs-toggle="modal" data-bs-target="#volModal8">
+                  <span class="vol-org">Mozilla</span>
+                  <span class="vol-pos">Localization Volunteer</span>
+                </button>
+              </div>
+              <div class="col-6 col-md-4 col-xl-3">
+                <button type="button" class="vol-card h-100" data-bs-toggle="modal" data-bs-target="#volModal9">
+                  <span class="vol-org">Google Developer Student Club RNSIT</span>
+                  <span class="vol-pos">Core Team Member</span>
+                </button>
+              </div>
+              </div>
+            </div>
+            <div class="text-center mt-3">
+              <button
+                class="btn btn-outline-light collapse-label-btn"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#moreVolunteer"
+                aria-expanded="false"
+                aria-controls="moreVolunteer"
+                data-more="Show more roles"
+                data-less="Hide roles"
+              >
+                <span class="btn-label">Show more roles</span>
+              </button>
+            </div>
+<!-- /@resume:volunteer -->
+        </div>
+      </section>
+
+      <!-- Publications -->
+      <section class="page-section page-section--tinted" id="publications" aria-labelledby="publications-heading">
+        <div class="container">
+          <h2 class="section-heading text-center" id="publications-heading">Publications</h2>
+          <div class="px-divider" aria-hidden="true">
+            <span class="px-line"></span>
+            <svg class="px-star" viewBox="0 0 9 9" width="22" height="22" shape-rendering="crispEdges" fill="currentColor"><path d="M4 0h1v9H4zM0 4h9v1H0zM3 1h3v1H3zM1 3h7v1H1zM1 5h7v1H1zM3 7h3v1H3zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z"/></svg>
+            <span class="px-line"></span>
+          </div>
+          <!-- @resume:publications -->
+<div class="row g-4 justify-content-center">
+
+              <div class="col-lg-6">
+                <article class="px-panel px-card h-100 reveal">
+                  <h3 class="px-card-title"><a href="https://doi.org/10.5281/zenodo.25211659" target="_blank" rel="noopener">AEGIS: A Privacy-Minimised, Browser-Native System for Exam Integrity Monitoring</a></h3>
+                  <div class="px-pub-meta mt-3">
+                    <span class="px-date">Zenodo</span>
+                    <span class="px-date">Aug 2026</span>
+                    <span class="px-chip px-chip--gold">paper</span>
+                  </div>
+                  <p class="px-summary mt-2 mb-0">A browser-native examination integrity system that combines six privacy-minimised behavioural signals, namely tab switching, paste events, keystroke rhythm, response latency, answer-timing consistency, and viewport resizing, into a single interpretable confidence score for human review, with no webcam, microphone, or key-content capture.</p>
+                </article>
+              </div>
+              <div class="col-lg-6">
+                <article class="px-panel px-card h-100 reveal">
+                  <h3 class="px-card-title"><a href="https://doi.org/10.5281/zenodo.25164622" target="_blank" rel="noopener">Insight - An Application to Help Blind People</a></h3>
+                  <div class="px-pub-meta mt-3">
+                    <span class="px-date">Zenodo</span>
+                    <span class="px-date">Dec 2020</span>
+                    <span class="px-chip px-chip--gold">paper</span>
+                  </div>
+                  <p class="px-summary mt-2 mb-0">An application that would assist people with visual impairment in analysing their surroundings.</p>
+                </article>
+              </div>
+            </div>
+<!-- /@resume:publications -->
+        </div>
+      </section>
+
+      <!-- Contact: original Static Forms form -->
+      <section class="page-section" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <h2 class="section-heading text-center" id="contact-heading">Get In Touch</h2>
+          <div class="px-divider" aria-hidden="true">
+            <span class="px-line"></span>
+            <svg class="px-star" viewBox="0 0 9 9" width="22" height="22" shape-rendering="crispEdges" fill="currentColor"><path d="M4 0h1v9H4zM0 4h9v1H0zM3 1h3v1H3zM1 3h7v1H1zM1 5h7v1H1zM3 7h3v1H3zM2 2h1v1H2zM6 2h1v1H6zM2 6h1v1H2zM6 6h1v1H6z"/></svg>
+            <span class="px-line"></span>
+          </div>
+          <div class="row">
+            <div class="col-lg-8 mx-auto">
+              <div class="px-panel px-card px-contact-panel">
+                <form action="https://api.staticforms.xyz/submit" method="post" id="contactForm" name="sentMessage">
+                  <div class="mb-4">
+                    <label class="form-label" for="name">Name</label>
+                    <div class="input-group input-group-lg">
+                      <span class="input-group-text"><i class="fa-solid fa-user" aria-hidden="true"></i></span>
+                      <input class="form-control" id="name" name="name" type="text" placeholder="Name" required autocomplete="name">
+                    </div>
+                  </div>
+
+                  <div class="mb-4">
+                    <label class="form-label" for="email">Email Address</label>
+                    <div class="input-group input-group-lg">
+                      <span class="input-group-text"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                      <input class="form-control" id="email" name="email" type="email" placeholder="Email Address" required autocomplete="email">
+                    </div>
+                  </div>
+
+                  <div class="mb-4">
+                    <label class="form-label" for="phone">Phone Number</label>
+                    <div class="input-group input-group-lg">
+                      <span class="input-group-text"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+                      <input class="form-control" id="phone" name="phone" type="tel" placeholder="Phone Number" required autocomplete="tel">
+                    </div>
+                  </div>
+
+                  <div class="mb-4">
+                    <label class="form-label" for="message">Message</label>
+                    <textarea class="form-control" id="message" name="message" rows="5" placeholder="Message" required></textarea>
+                  </div>
+
+                  <input type="hidden" name="accessKey" id="accessKey" value="673b0a21-0515-45f9-b56b-66d65e131e7b">
+                  <input type="text" name="honeypot" id="honeypot" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                  <div class="text-center mt-4">
+                    <button class="btn btn-primary btn-lg" id="sendMessageButton" type="submit">
+                      <i class="fa-solid fa-paper-plane" aria-hidden="true"></i><span>Send</span>
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-    <!-- Footer-->
-    <footer class="footer text-center">
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
       <div class="container">
-        <div class="row">
-          <!-- Footer Location-->
-          <div class="col-lg-4 mb-5 mb-lg-0">
-            <h4 class="text-uppercase mb-4">Location</h4>
-            <p class="lead mb-0">
-              Dublin, Ireland
-            </p>
-          </div>
-          <!-- Footer Social Icons-->
-          <div class="col-lg-4 mb-5 mb-lg-0">
-            <h4 class="text-uppercase mb-4">Around the Web</h4>
-            <a
-              class="btn btn-outline-light btn-social mx-1"
-              href="https://github.com/vijethph"
-              ><i class="fab fa-fw fa-github"></i></a
-            ><a
-              class="btn btn-outline-light btn-social mx-1"
-              href="https://www.google.com"
-              ><i class="fab fa-fw fa-google"></i></a
-            ><a
-              class="btn btn-outline-light btn-social mx-1"
-              href="https://in.linkedin.com/in/vijethph1999"
-              ><i class="fab fa-fw fa-linkedin-in"></i></a
-            ><a
-              class="btn btn-outline-light btn-social mx-1"
-              href="mailto:vijeth.ph@outlook.com"
-              ><i class="fa fa-fw fa-envelope"></i
-            ></a>
-          </div>
-          <!-- Footer About Text-->
+        <div class="row g-4 text-center">
           <div class="col-lg-4">
-            <h4 class="text-uppercase mb-4">Credits</h4>
-            <p class="lead mb-0">
-              Freelance is a free to use, MIT licensed Bootstrap theme created
-              by
-              <a href="https://startbootstrap.com">Start Bootstrap</a>
-              .
+            <h3>Location</h3>
+            <p class="mb-0">Cork, Ireland</p>
+          </div>
+          <div class="col-lg-4">
+            <h3>Around the Web</h3>
+            <div class="px-social">
+              <a class="btn btn-outline-light" href="https://github.com/vijethph" target="_blank" rel="noopener" aria-label="GitHub">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+              <a class="btn btn-outline-light" href="https://www.linkedin.com/in/vijethph1999/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              </a>
+              <a class="btn btn-outline-light" href="https://orcid.org/0009-0003-5676-6355" target="_blank" rel="noopener" aria-label="ORCID">
+                <i class="fa-brands fa-orcid" aria-hidden="true"></i>
+              </a>
+              <a class="btn btn-outline-light" href="mailto:vijeth.ph@outlook.com" aria-label="Email">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <h3>Credits</h3>
+            <p class="mb-0">
+              Pixel-art site built with <a href="https://getbootstrap.com/" target="_blank" rel="noopener">Bootstrap 5</a>.
+              Original theme by <a href="https://startbootstrap.com/theme/freelancer" target="_blank" rel="noopener">Start Bootstrap</a>.
+              Pixel art from <a href="https://pixelart.studio" target="_blank" rel="noopener">pixelart.studio</a>.
+              Effects by <a href="https://github.com/patch-gg/pixelfx" target="_blank" rel="noopener">pixelfx</a>.
             </p>
           </div>
         </div>
       </div>
     </footer>
-    <!-- Copyright Section-->
-    <div class="copyright py-4 text-center text-white">
+    <div class="copyright">
       <div class="container">
-        <small>
-          Copyright &copy; Vijeth P H
-          <!-- This script automatically adds the current year to your website footer-->
-          <!-- (credit: https://updateyourfooter.com/)-->
-          <script>
-            document.write(new Date().getFullYear());
-          </script>
-        </small>
+        Copyright &copy; Vijeth P H <span id="copyrightYear">2026</span>
       </div>
     </div>
-    <!-- Scroll to Top Button (Only visible on small and extra-small screen sizes)-->
-    <div class="scroll-to-top d-lg-none position-fixed">
-      <a
-        class="js-scroll-trigger d-block text-center text-white rounded"
-        href="#page-top"
-        ><i class="fa fa-chevron-up"></i
-      ></a>
-    </div>
-    <!-- Portfolio Modals-->
-    <!-- Portfolio Modal 1-->
-    <div
-      class="portfolio-modal modal fade"
-      id="portfolioModal1"
-      tabindex="-1"
-      role="dialog"
-      aria-labelledby="portfolioModal1Label"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog modal-xl" role="document">
-        <div class="modal-content">
-          <button
-            class="close"
-            type="button"
-            data-dismiss="modal"
-            aria-label="Close"
-          >
-            <span aria-hidden="true"><i class="fas fa-times"></i></span>
-          </button>
-          <div class="modal-body text-center">
-            <div class="container">
-              <div class="row justify-content-center">
-                <div class="col-lg-8">
-                  <!-- Portfolio Modal - Title-->
-                  <h2
-                    class="portfolio-modal-title text-secondary text-uppercase mb-0"
-                    id="portfolioModal1Label"
-                  >
-                    FeedHub
-                  </h2>
-                  <!-- Icon Divider-->
-                  <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon">
-                      <i class="fas fa-star"></i>
-                    </div>
-                    <div class="divider-custom-line"></div>
-                  </div>
-                  <!-- Portfolio Modal - Image-->
-                  <img
-                    class="img-fluid rounded mb-5"
-                    src="assets/img/portfolio/FeedHubRSS.png"
-                    alt="FeedHub"
-                  />
-                  <!-- Portfolio Modal - Text-->
 
-                  <ul class="list-group mb-5">
-                    <li class="list-group-item">
-                      This is a News Aggregator and RSS Reader app built with
-                      Vue.js and Firebase which uses Firebase Auth and Azure AD
-                      to implement Google Sign-in, Microsoft Sign-in and
-                      password reset features.
-                    </li>
-                    <li class="list-group-item">
-                      Adopted Firestore Database to save and update user's
-                      favourite news sources and RSS feeds, and implemented an
-                      Azure Function to receive RSS site URLs, fetch latest RSS
-                      feeds, parse them and send feed data to the user.
-                    </li>
-                    <li class="list-group-item">
-                      Leveraged GitHub Actions to create a fully automated CI/CD
-                      pipeline to deploy the app to Firebase Hosting,
-                      OpenWeatherMap API to get current weather and NewsAPI to
-                      fetch latest news.
-                    </li>
-                    <li class="list-group-item">
-                      Tech Stack employed: Vue.js Framework, Firebase Auth,
-                      Firestore DB, Azure Functions.
-                    </li>
-                  </ul>
+    <a href="#page-top" id="scrollTop" class="btn btn-primary scroll-to-top" aria-label="Scroll to top">
+      <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+    </a>
 
-                  <button
-                    class="btn btn-primary"
-                    onclick="location.href='https://github.com/vijethph/FeedHub'"
-                    data-dismiss="modal"
-                  >
-                    <i class="fas fa-code fa-fw"></i> View Code
-                  </button>
-                </div>
+    <!-- All modals render outside section stacking contexts so they sit above the backdrop -->
+    <div id="siteModals">
+      <!-- @resume:modals -->
+<div class="modal fade" id="projectModal1" tabindex="-1" aria-labelledby="projectModal1Label">
+          <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="projectModal1Label">AEGIS (Adaptive Exam Guardian and Integrity System)</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img class="modal-project-cover" src="assets/img/portfolio/placeholder-aegis.png" alt="Placeholder image for AEGIS (Adaptive Exam Guardian and Integrity System)" width="640" height="400" loading="lazy" decoding="async">
+                <p class="lead">Developed a browser-based online examination platform that uses privacy-preserving behavioural signals to support human-led academic integrity reviews and monitoring</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Led a six-person team to develop AEGIS, a browser-based online examination platform that uses privacy-preserving behavioural signals to support human-led academic integrity reviews and monitoring</li>
+                  <li>Architected a full-stack system using React, TypeScript, Python, FastAPI, PostgreSQL, WebSockets, Docker, Kubernetes, and Azure, supporting asynchronous telemetry, exam workflows, exam management, live monitoring, explainable risk scoring, AI-assisted grading, and automated reporting</li>
+                  <li>Implemented privacy-by-design controls that captured behavioural metadata without webcams, microphones, or screen recording, while integrating optional Azure OpenAI and Ollama capabilities for integrity briefs, grading suggestions, and answer-similarity analysis, with human review, student-specific baselines, and consent controls</li>
+                  <li>Engineered professor and student workflows, including quiz authoring, scheduling, enrolment, timed exams, auto-save, result management, and open-book resources</li>
+                  <li>Validated the platform through end-to-end testing, load testing at up to 10000 concurrent students, and a controlled pilot achieving good precision, recall, F1, and AUC-ROC with a zero false-positive rate, while deploying reproducible environments through Docker, Azure Kubernetes and GitHub Actions</li>
+                </ul>
+                <h4 class="modal-section-title">Tech Stack</h4>
+                <p class="px-tech-stack">Python, FastAPI, SQLAlchemy, PostgreSQL, React, TypeScript, Vite, Tailwind CSS, Playwright, Docker, k6, Kubernetes, Helm, Kustomize, Azure Container Apps, Azure Kubernetes Service, Azure Bicep, Azure Container Registry, Azure Service Bus, Azure Blob Storage, Azure Key Vault, Azure Communication Services, Azure OpenAI, Ollama, GitHub Actions, OIDC, nginx, SQLite, Ruff, and ESLint</p>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-primary" href="https://github.com/COMP47250-team-project/AEGIS" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i><span>View Code</span>
+                </a>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-    <!-- Portfolio Modal 2-->
-    <div
-      class="portfolio-modal modal fade"
-      id="portfolioModal2"
-      tabindex="-1"
-      role="dialog"
-      aria-labelledby="portfolioModal2Label"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog modal-xl" role="document">
-        <div class="modal-content">
-          <button
-            class="close"
-            type="button"
-            data-dismiss="modal"
-            aria-label="Close"
-          >
-            <span aria-hidden="true"><i class="fas fa-times"></i></span>
-          </button>
-          <div class="modal-body text-center">
-            <div class="container">
-              <div class="row justify-content-center">
-                <div class="col-lg-8">
-                  <!-- Portfolio Modal - Title-->
-                  <h2
-                    class="portfolio-modal-title text-secondary text-uppercase mb-0"
-                    id="portfolioModal2Label"
-                  >
-                    PlacementCell
-                  </h2>
-                  <!-- Icon Divider-->
-                  <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon">
-                      <i class="fas fa-star"></i>
-                    </div>
-                    <div class="divider-custom-line"></div>
-                  </div>
-                  <!-- Portfolio Modal - Image-->
-                  <img
-                    class="img-fluid rounded mb-5"
-                    src="assets/img/portfolio/ide.png"
-                    alt="PlacementCell"
-                  />
-                  <!-- Portfolio Modal - Text-->
-                  <ul class="list-group mb-5">
-                    <li class="list-group-item">
-                      This is a MERN Stack App that provides a recruitment
-                      training platform for students, with attributes like user
-                      authentication, discussion forum, quiz, videos playlist
-                      and dashboard for company updates.
-                    </li>
-                    <li class="list-group-item">
-                      Formulated a quiz component with multiple choice
-                      questions, timer alerts, result analysis and notification
-                      features, and a discussion forum that allows students to
-                      edit and delete posts and comments, and a video player
-                      with aptitude practice videos playlist
-                    </li>
-                    <li class="list-group-item">
-                      Leveraged GitHub Actions to create a fully automated CI/CD
-                      pipeline to deploy the app to Azure App Service, and
-                      HackerEarth API to create a functional code compiler with
-                      support for C, C++, Java and Python Languages.
-                    </li>
-                    <li class="list-group-item">
-                      Tech Stack involved: MongoDB, Express and React
-                      Frameworks, Node.js runtime.
-                    </li>
-                  </ul>
-                  <button
-                    class="btn btn-primary"
-                    onclick="location.href='https://github.com/vijethph/PlacementCell'"
-                    data-dismiss="modal"
-                  >
-                    <i class="fas fa-code fa-fw"></i> View Code
-                  </button>
-                </div>
+        <div class="modal fade" id="projectModal2" tabindex="-1" aria-labelledby="projectModal2Label">
+          <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="projectModal2Label">Sentinel Breach</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img class="modal-project-cover" src="assets/img/portfolio/placeholder-sentinel-breach.png" alt="Placeholder image for Sentinel Breach" width="640" height="400" loading="lazy" decoding="async">
+                <p class="lead">Built a 3D cyberpunk endless runner in Unity, implementing auto-running, lane-based movement, collectibles, gadgets, checkpoints, and progressive difficulty across PC and Android</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Developed a 3D cyberpunk endless runner in Unity and C#, featuring auto-running, lane-based movement, custom physics, combat, hazards, collectibles, gadgets, checkpoints, and progressive difficulty across PC and Android</li>
+                  <li>Engineered an expandable procedural level system using reusable corridor segments, object pooling, weighted spawning, adaptive obstacles, and customized difficulty scaling to support continuous gameplay</li>
+                  <li>Implemented event-driven gameplay, and progression systems with power-ups, quests, skill-tree progression, XP, persistent player data, and dynamic UI using Unity Input System, Cinemachine, and TextMesh Pro</li>
+                  <li>Integrated multi-platform controls with desktop keyboard, touch, swipe, accelerometer, and gyroscope input, alongside camera effects, audio feedback, and responsive Android-specific UI</li>
+                </ul>
+                <h4 class="modal-section-title">Tech Stack</h4>
+                <p class="px-tech-stack">Unity, C#, Cinemachine, Windows, Android, Git, GitHub Actions</p>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-primary" href="https://github.com/vijethph/SentinelBreach" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i><span>View Code</span>
+                </a>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-    <!-- Portfolio Modal 3-->
-    <div
-      class="portfolio-modal modal fade"
-      id="portfolioModal3"
-      tabindex="-1"
-      role="dialog"
-      aria-labelledby="portfolioModal3Label"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog modal-xl" role="document">
-        <div class="modal-content">
-          <button
-            class="close"
-            type="button"
-            data-dismiss="modal"
-            aria-label="Close"
-          >
-            <span aria-hidden="true"><i class="fas fa-times"></i></span>
-          </button>
-          <div class="modal-body text-center">
-            <div class="container">
-              <div class="row justify-content-center">
-                <div class="col-lg-8">
-                  <!-- Portfolio Modal - Title-->
-                  <h2
-                    class="portfolio-modal-title text-secondary text-uppercase mb-0"
-                    id="portfolioModal3Label"
-                  >
-                    LedgerCoin
-                  </h2>
-                  <!-- Icon Divider-->
-                  <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon">
-                      <i class="fas fa-star"></i>
-                    </div>
-                    <div class="divider-custom-line"></div>
-                  </div>
-                  <!-- Portfolio Modal - Image-->
-                  <img
-                    class="img-fluid rounded mb-5"
-                    src="assets/img/portfolio/blocksonchain.png"
-                    alt="LedgerCoin"
-                  />
-                  <!-- Portfolio Modal - Text-->
-                  <ul class="list-group mb-5">
-                    <li class="list-group-item">
-                      This is an Angular app to visualize the working of
-                      Blockchain with simple Proof-of-Work algorithm.
-                    </li>
-                    <li class="list-group-item">
-                      Incorporated user authentication, wallet generation,
-                      transaction verification and signing features into the
-                      app.
-                    </li>
-                    <li class="list-group-item">
-                      Utilized CoinGecko API to fetch latest Bitcoin exchange
-                      prices and CoinLib API for currency conversion.
-                    </li>
-                    <li class="list-group-item">
-                      Tech Stack involved: MongoDB, Angular, Express Framework
-                      and NodeJS runtime.
-                    </li>
-                  </ul>
-
-                  <button
-                    class="btn btn-primary"
-                    onclick="location.href='https://github.com/vijethph/LedgerCoin'"
-                    data-dismiss="modal"
-                  >
-                    <i class="fas fa-code fa-fw"></i> View Code
-                  </button>
-                </div>
+        <div class="modal fade" id="projectModal3" tabindex="-1" aria-labelledby="projectModal3Label">
+          <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="projectModal3Label">Bombscape</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img class="modal-project-cover" src="assets/img/portfolio/placeholder-bombscape.png" alt="Placeholder image for Bombscape" width="640" height="400" loading="lazy" decoding="async">
+                <p class="lead">Built a Java MVC-based Bomberman game, implementing real-time gameplay mechanics, customizable levels, automated testing, and CI/CD with Maven and GitHub Actions, culminating in a packaged JAR release</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Architected a Java Swing, MVC-based bomberman game with a 100 FPS loop and a 750 × 950 playfield, structured around reusable packages</li>
+                  <li>Engineered grid-based movement, timed bombs, explosion chains, destructible walls, bomb-push mechanics, and power-up mechanics, including the bomb-push feature and hidden rewards in .bombmap levels</li>
+                  <li>Designed Sandbox and Versus modes with level filtering, a Swing-based level editor for custom maps, and clear start-menu and gameplay flows for single-player and two-player play</li>
+                  <li>Integrated sound effects, background music, custom pixel-font rendering, responsive gameplay controls, status-bar updates, score tracking and cached asset loading for smooth gameplay, while validating performance and build quality with Maven, JUnit 5, and and published the packaged JAR as a GitHub Actions release artifact</li>
+                </ul>
+                <h4 class="modal-section-title">Tech Stack</h4>
+                <p class="px-tech-stack">Java, Swing (Java 2D), Maven, JUnit, Checkstyle, Git, GitHub Actions</p>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-primary" href="https://github.com/vijethph/bombscape" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i><span>View Code</span>
+                </a>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-    <!-- Portfolio Modal 4-->
-    <div
-      class="portfolio-modal modal fade"
-      id="portfolioModal4"
-      tabindex="-1"
-      role="dialog"
-      aria-labelledby="portfolioModal4Label"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog modal-xl" role="document">
-        <div class="modal-content">
-          <button
-            class="close"
-            type="button"
-            data-dismiss="modal"
-            aria-label="Close"
-          >
-            <span aria-hidden="true"><i class="fas fa-times"></i></span>
-          </button>
-          <div class="modal-body text-center">
-            <div class="container">
-              <div class="row justify-content-center">
-                <div class="col-lg-8">
-                  <!-- Portfolio Modal - Title-->
-                  <h2
-                    class="portfolio-modal-title text-secondary text-uppercase mb-0"
-                    id="portfolioModal4Label"
-                  >
-                    Cinematics
-                  </h2>
-                  <!-- Icon Divider-->
-                  <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon">
-                      <i class="fas fa-star"></i>
-                    </div>
-                    <div class="divider-custom-line"></div>
-                  </div>
-                  <!-- Portfolio Modal - Image-->
-                  <img
-                    class="img-fluid rounded mb-5"
-                    src="assets/img/portfolio/cinematicshomepage.jpg"
-                    alt="Cinematics"
-                  />
-                  <!-- Portfolio Modal - Text-->
-                  <ul class="list-group mb-5">
-                    <li class="list-group-item">
-                      A Spring Boot Application that gives basic information
-                      about movies, based on user's queries.
-                    </li>
-                    <li class="list-group-item">
-                      Tech Stack involved: Spring Framework, Hibernate ORM,
-                      Java, PostgreSQL DB as backend, and Thymeleaf Engine,
-                      HTML, CSS and JavaScript as frontend.
-                    </li>
-                    <li class="list-group-item">
-                      Users can search for their favourite movies, actors and
-                      directors and view corresponding details.
-                    </li>
-                    <li class="list-group-item">
-                      Application has custom movie search abilities based on
-                      language, genre and can filter and sort the results based
-                      on any movie criteria.
-                    </li>
-                  </ul>
-
-                  <button
-                    class="btn btn-primary"
-                    onclick="location.href='https://github.com/vijethph/cinematics'"
-                    data-dismiss="modal"
-                  >
-                    <i class="fas fa-code fa-fw"></i> View Code
-                  </button>
-                </div>
+        <div class="modal fade" id="projectModal4" tabindex="-1" aria-labelledby="projectModal4Label">
+          <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="projectModal4Label">The Mole</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img class="modal-project-cover" src="assets/img/portfolio/placeholder-the-mole.png" alt="Placeholder image for The Mole" width="640" height="400" loading="lazy" decoding="async">
+                <p class="lead">Developed a top-down stealth heist game in Unity in a two-person team, implementing dual-character gameplay, guard AI, stealth mechanics, and a progression system, culminating in a published game on itch.io for the UCD NetSoc Game Jam</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Developed a top-down stealth heist game in Unity and C#, featuring dual-character gameplay where players control a thief and a mole to navigate customized floors, progression systems, open safes, and escape</li>
+                  <li>Engineered core gameplay systems including character movement, guard AI, room switching, stealth mechanics, security cameras, lighting, alarms, trust management, deterministic malfunctions and floor progression using Unity 2D physics and Cinemachine</li>
+                  <li>Integrated reusable prefabs, room administration, tilemaps, UI, audio, and game-state management to create a cohesive real-time gameplay experience across multiple levels</li>
+                  <li>Collaborated in a two-person team to deliver and publish the game in one week on itch.io for the 2026 UCD NetSoc Game Jam, where it received third prize</li>
+                </ul>
+                <h4 class="modal-section-title">Tech Stack</h4>
+                <p class="px-tech-stack">Unity, C#, Cinemachine, Rigidbody2D, Windows, GitHub Actions</p>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-primary" href="https://github.com/vijethph/the-mole" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i><span>View Code</span>
+                </a>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-    <!-- Portfolio Modal 5-->
-    <div
-      class="portfolio-modal modal fade"
-      id="portfolioModal5"
-      tabindex="-1"
-      role="dialog"
-      aria-labelledby="portfolioModal5Label"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog modal-xl" role="document">
-        <div class="modal-content">
-          <button
-            class="close"
-            type="button"
-            data-dismiss="modal"
-            aria-label="Close"
-          >
-            <span aria-hidden="true"><i class="fas fa-times"></i></span>
-          </button>
-          <div class="modal-body text-center">
-            <div class="container">
-              <div class="row justify-content-center">
-                <div class="col-lg-8">
-                  <!-- Portfolio Modal - Title-->
-                  <h2
-                    class="portfolio-modal-title text-secondary text-uppercase mb-0"
-                    id="portfolioModal5Label"
-                  >
-                    SocketChat
-                  </h2>
-                  <!-- Icon Divider-->
-                  <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon">
-                      <i class="fas fa-star"></i>
-                    </div>
-                    <div class="divider-custom-line"></div>
-                  </div>
-                  <!-- Portfolio Modal - Image-->
-                  <img
-                    class="img-fluid rounded mb-5"
-                    src="assets/img/portfolio/chatting.jpg"
-                    alt="SocketChat"
-                  />
-                  <!-- Portfolio Modal - Text-->
-                  <ul class="list-group mb-5">
-                    <li class="list-group-item">
-                      An online chat application based on SocketIO and Express
-                      Javascript Frameworks.
-                    </li>
-                    <li class="list-group-item">
-                      Provides environment for real-time communication for
-                      multiple users at the same time.
-                    </li>
-                    <li class="list-group-item">
-                      Can be deployed online using Localtunnel, to enable
-                      chatting and usage of application from many endpoints.
-                    </li>
-                    <li class="list-group-item">
-                      Made using HTML for markup, Bootstrap CSS for styling and
-                      Javascript for functionality.
-                    </li>
-                  </ul>
-
-                  <button
-                    class="btn btn-primary"
-                    onclick="location.href='https://github.com/vijethph/SocketChat'"
-                    data-dismiss="modal"
-                  >
-                    <i class="fas fa-code fa-fw"></i>
-                    View Code
-                  </button>
-                </div>
+        <div class="modal fade" id="projectModal5" tabindex="-1" aria-labelledby="projectModal5Label">
+          <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="projectModal5Label">Navflux</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img class="modal-project-cover" src="assets/img/portfolio/placeholder-navflux.png" alt="Placeholder image for Navflux" width="640" height="400" loading="lazy" decoding="async">
+                <p class="lead">Engineered a real-time taxi tracking pipeline using Kafka, Spark Structured Streaming, HBase, Redis, and FastAPI, implementing streaming analytics, geospatial processing, and live WebSocket/GeoJSON visualization</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Built a real-time taxi tracking data pipeline using Kafka, Spark Structured Streaming, HBase for historical storage, Redis as a hot cache, and a FastAPI REST dashboard</li>
+                  <li>Developed a configurable synthetic taxi GPS data generator and programmed a Kafka publisher to stream JSON telemetry into topic-based event flows</li>
+                  <li>Engineered Spark streaming jobs with checkpointing, watermarking, windowed aggregations, Haversine-based speed calculations, and geohash hotspot detection, persisting analytics to HBase for historical queries</li>
+                  <li>Implemented a Redis cache layer and served GeoJSON to a Leaflet.js dashboard that combines REST polling with WebSocket streams for live map updates</li>
+                  <li>Deployed the system with Docker Compose and Kubernetes, and automated CI/CD using GitHub Actions, security scans, and reproducible multi-stage container builds</li>
+                </ul>
+                <h4 class="modal-section-title">Tech Stack</h4>
+                <p class="px-tech-stack">Apache Kafka, Spark, HBase, Redis, Python, FastAPI, Leaflet.js, Docker, Kubernetes</p>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-primary" href="https://github.com/vijethph/navflux" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i><span>View Code</span>
+                </a>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-    <!-- Portfolio Modal 6-->
-    <div
-      class="portfolio-modal modal fade"
-      id="portfolioModal6"
-      tabindex="-1"
-      role="dialog"
-      aria-labelledby="portfolioModal6Label"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog modal-xl" role="document">
-        <div class="modal-content">
-          <button
-            class="close"
-            type="button"
-            data-dismiss="modal"
-            aria-label="Close"
-          >
-            <span aria-hidden="true"><i class="fas fa-times"></i></span>
-          </button>
-          <div class="modal-body text-center">
-            <div class="container">
-              <div class="row justify-content-center">
-                <div class="col-lg-8">
-                  <!-- Portfolio Modal - Title-->
-                  <h2
-                    class="portfolio-modal-title text-secondary text-uppercase mb-0"
-                    id="portfolioModal6Label"
-                  >
-                    Insight
-                  </h2>
-                  <!-- Icon Divider-->
-                  <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon">
-                      <i class="fas fa-star"></i>
-                    </div>
-                    <div class="divider-custom-line"></div>
-                  </div>
-                  <!-- Portfolio Modal - Image-->
-                  <img
-                    class="img-fluid rounded mb-5"
-                    src="assets/img/portfolio/InsightArchitecture3.png"
-                    alt="Insight"
-                  />
-                  <!-- Portfolio Modal - Text-->
-                  <ul class="list-group mb-5">
-                    <li class="list-group-item">
-                      A Flutter app that uses Firebase ML vision, Tensorflow Lite, and in-built speech recognition and text-to-speech capabilities to act like a third eye for blind people.
-                    </li>
-                    <li class="list-group-item">
-                      Uses Firebase ML vision to detect human faces, and optical character recognition(OCR) for real-world text, with text-to-speech output.
-                    </li>
-                    <li class="list-group-item">
-                      Blind people can authenticate with fingerprint, issue voice commands to perform face recognition, object detection, OCR, automatic URL and text summarization, translate languages, send GPS location, and perform video calling with volunteers.
-                    </li>
-                    <li class="list-group-item">
-                      Tech Stack involved: Flutter, Python, Flask, Sumy, Trafilatura, Firebase ML vision, Tensorflow Lite, Google Translate API, IBM Watson Text-to-Speech, Agora Cloud SDK, Docker Compose, Okteto Cloud Kubernetes and Container Registry
-                    </li>
-                  </ul>
-
-                  <button
-                    class="btn btn-primary"
-                    onclick="location.href='https://github.com/vijethph/Insight'"
-                    data-dismiss="modal"
-                  >
-                    <i class="fas fa-code fa-fw"></i>
-                    View Code
-                  </button>
-                </div>
+        <div class="modal fade" id="projectModal6" tabindex="-1" aria-labelledby="projectModal6Label">
+          <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="projectModal6Label">Augmented Reality Ad Blocker</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img class="modal-project-cover" src="assets/img/portfolio/placeholder-ar-adblocker.png" alt="Placeholder image for Augmented Reality Ad Blocker" width="640" height="400" loading="lazy" decoding="async">
+                <p class="lead">Built an Android AR app that uses on‑device YOLOv8 to detect real‑world ads and overlay 3D prohibition signs in real time with automated Android builds</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Developed an Android augmented reality app that detects real-world advertisements by overlaying 3D prohibition signs on top of detected advertisements in real time</li>
+                  <li>Implemented an on-device YOLOv8 (ONNX) inference pipeline with Unity Sentis, converting frames into a reusable tensor on a configurable 0.5s interval</li>
+                  <li>Optimized the detection workflow with asynchronous GPU readback, reusable textures and tensors, configurable detection intervals, and capped per-frame detections to minimize frame drops on mobile hardware</li>
+                  <li>Fabricated the 3D prohibition sign in Blender and imported it into Unity as a prefab with materials suitable for AR visibility</li>
+                  <li>Automated Android release builds with GitHub Actions, producing ARM64 APK artifacts and GitHub Releases on version tags, with Unity Library caching and runner disk-space cleanup</li>
+                </ul>
+                <h4 class="modal-section-title">Tech Stack</h4>
+                <p class="px-tech-stack">Unity, C#, .NET framework, Blender, ARCore services, GitHub Actions, GameCI</p>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-primary" href="https://github.com/vijethph/augmented-reality-adblocker" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i><span>View Code</span>
+                </a>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-
-    <!-- Portfolio Modal 7-->
-    <div
-      class="portfolio-modal modal fade"
-      id="portfolioModal7"
-      tabindex="-1"
-      role="dialog"
-      aria-labelledby="portfolioModal7Label"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog modal-xl" role="document">
-        <div class="modal-content">
-          <button
-            class="close"
-            type="button"
-            data-dismiss="modal"
-            aria-label="Close"
-          >
-            <span aria-hidden="true"><i class="fas fa-times"></i></span>
-          </button>
-          <div class="modal-body text-center">
-            <div class="container">
-              <div class="row justify-content-center">
-                <div class="col-lg-8">
-                  <!-- Portfolio Modal - Title-->
-                  <h2
-                    class="portfolio-modal-title text-secondary text-uppercase mb-0"
-                    id="portfolioModal7Label"
-                  >
-                    Credit Card Validation
-                  </h2>
-                  <!-- Icon Divider-->
-                  <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon">
-                      <i class="fas fa-star"></i>
-                    </div>
-                    <div class="divider-custom-line"></div>
-                  </div>
-                  <!-- Portfolio Modal - Image-->
-                  <img
-                    class="img-fluid rounded mb-5"
-                    src="assets/img/portfolio/creditcardscreen.jpg"
-                    alt="Credit Card Validation"
-                  />
-                  <!-- Portfolio Modal - Text-->
-                  <ul class="list-group mb-5">
-                    <li class="list-group-item">
-                      A JavaFX program that uses an implementation of Luhn's
-                      Algorithm to determine the validity of credit card
-                      numbers.
-                    </li>
-                    <li class="list-group-item">
-                      It captures the image of credit card using Webcam Capture
-                      API, parses the digits in the image using Tesseract OCR,
-                      and gives the corresponding credit card number as input to
-                      the validation procedure.
-                    </li>
-                    <li class="list-group-item">
-                      User is allowed to change/edit the parsed digits in the
-                      credit card number before performing validity check.
-                    </li>
-                    <li class="list-group-item">
-                      Tech Stack involved: JavaFX, Webcam Capture API, JavaCPP
-                      Presets library, Tesseract OCR.
-                    </li>
-                  </ul>
-
-                  <button
-                    class="btn btn-primary"
-                    onclick="location.href='https://github.com/vijethph/credit-card-validation'"
-                    data-dismiss="modal"
-                  >
-                    <i class="fas fa-code fa-fw"></i> View Code
-                  </button>
-                </div>
+        <div class="modal fade" id="projectModal7" tabindex="-1" aria-labelledby="projectModal7Label">
+          <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="projectModal7Label">MediFlow</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img class="modal-project-cover" src="assets/img/portfolio/placeholder-mediflow.png" alt="Placeholder image for MediFlow" width="640" height="400" loading="lazy" decoding="async">
+                <p class="lead">Architected a scalable, secure microservices healthcare platform with standardized APIs, async workflows, and Kubernetes deployment</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Architected a distributed healthcare patient-management platform composed of multiple microservices (Patient, Appointment, Prescription, Billing) using a database-per-service model across PostgreSQL and MongoDB, aligned with FHIR R4 resource standards</li>
+                  <li>Modeled shared Pydantic types and service-owned schemas, and implemented transactional workflows, migrations, and consistent middleware for validation and error handling</li>
+                  <li>Integrated synchronous inter-service REST validation with asynchronous RabbitMQ event-driven workflows, complemented by Redis caching to improve performance and workflow resilience</li>
+                  <li>Secured the system through JWT-based authentication and role-aware authorization enforced at Kong API Gateway, alongside CORS controls and audit-friendly logging practices</li>
+                  <li>Deployed and observed the platform in Kubernetes using containerized services, Prometheus metrics, Grafana dashboards, and automated testing pipelines to support reliability, scalability, and maintainability</li>
+                </ul>
+                <h4 class="modal-section-title">Tech Stack</h4>
+                <p class="px-tech-stack">FastAPI, Postgres, MongoDB, RabbitMQ, Redis, Kong, Prometheus, Grafana, Docker, Kubernetes, GitHub Actions</p>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-primary" href="https://github.com/vijethph/MediFlow" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i><span>View Code</span>
+                </a>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-
-    <!-- Portfolio Modal 8-->
-    <div
-      class="portfolio-modal modal fade"
-      id="portfolioModal8"
-      tabindex="-1"
-      role="dialog"
-      aria-labelledby="portfolioModal8Label"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog modal-xl" role="document">
-        <div class="modal-content">
-          <button
-            class="close"
-            type="button"
-            data-dismiss="modal"
-            aria-label="Close"
-          >
-            <span aria-hidden="true"><i class="fas fa-times"></i></span>
-          </button>
-          <div class="modal-body text-center">
-            <div class="container">
-              <div class="row justify-content-center">
-                <div class="col-lg-8">
-                  <!-- Portfolio Modal - Title-->
-                  <h2
-                    class="portfolio-modal-title text-secondary text-uppercase mb-0"
-                    id="portfolioModal8Label"
-                  >
-                    Barcode Scanner
-                  </h2>
-                  <!-- Icon Divider-->
-                  <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon">
-                      <i class="fas fa-star"></i>
-                    </div>
-                    <div class="divider-custom-line"></div>
-                  </div>
-                  <!-- Portfolio Modal - Image-->
-                  <img
-                    class="img-fluid rounded mb-5"
-                    src="assets/img/portfolio/kivybarcodd.jpg"
-                    alt="Barcode Scanner"
-                  />
-                  <!-- Portfolio Modal - Text-->
-                  <ul class="list-group mb-5">
-                    <li class="list-group-item">
-                      A Kivy Application, and its equivalent Android app that
-                      detects QR codes and barcodes in real-time, by accessing
-                      device camera.
-                    </li>
-                    <li class="list-group-item">
-                      Parses all forms of QR codes and barcodes into text and
-                      allows the user to search for the text in their respective
-                      Web Browser.
-                    </li>
-                    <li class="list-group-item">
-                      Has additional functionalities to pause, restart and stop
-                      the device camera.
-                    </li>
-                    <li class="list-group-item">
-                      Made with Kivy Framework, OpenCV and ZBar libraries, and
-                      implemented in Python and Android.
-                    </li>
-                  </ul>
-
-                  <button
-                    class="btn btn-primary"
-                    onclick="location.href='https://github.com/vijethph/Barcode-Scanner'"
-                    data-dismiss="modal"
-                  >
-                    <i class="fas fa-code fa-fw"></i> View Code
-                  </button>
-                </div>
+        <div class="modal fade" id="projectModal8" tabindex="-1" aria-labelledby="projectModal8Label">
+          <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="projectModal8Label">WeatherForge</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img class="modal-project-cover" src="assets/img/portfolio/placeholder-weatherforge.png" alt="Placeholder image for WeatherForge" width="640" height="400" loading="lazy" decoding="async">
+                <p class="lead">Built a real-time weather dashboard in Rails with live updates, integrated multiple data sources (weather, air quality, floods), automated syncs, geolocation search, and containerized deployment</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Built a real-time weather dashboard using Rails which renders current, hourly, historical, marine, air-quality and flood metrics</li>
+                  <li>Integrated Hotwire to deliver live updates over WebSockets, keeping dashboards and charts updated without page refreshes, and external data sources (Open-Meteo, OpenAQ) to ingest forecasts, air-quality metrics, geospatial metadata, and time-series sensor readings</li>
+                  <li>Automated scheduled weather syncs with Sidekiq, Redis and Solid Queue, enabling scalable data orchestration across local, Docker, and production environments</li>
+                  <li>Implemented location discovery via geocoding search and JSON APIs, enabling users to curate and manage city-based weather portfolios</li>
+                  <li>Containerized local dependencies with Docker Compose and streamlined deployment to Render via GitHub Actions using environment-based configuration with Postgres</li>
+                </ul>
+                <h4 class="modal-section-title">Tech Stack</h4>
+                <p class="px-tech-stack">Ruby, Rails, PostGIS, Hotwire, Sidekiq, Redis, Bootstrap, Chartkick, Docker Compose, Render</p>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-primary" href="https://github.com/vijethph/WeatherForge" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i><span>View Code</span>
+                </a>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-
-    <!-- Portfolio Modal 9-->
-    <div
-      class="portfolio-modal modal fade"
-      id="portfolioModal9"
-      tabindex="-1"
-      role="dialog"
-      aria-labelledby="portfolioModal9Label"
-      aria-hidden="true"
-    >
-      <div class="modal-dialog modal-xl" role="document">
-        <div class="modal-content">
-          <button
-            class="close"
-            type="button"
-            data-dismiss="modal"
-            aria-label="Close"
-          >
-            <span aria-hidden="true"><i class="fas fa-times"></i></span>
-          </button>
-          <div class="modal-body text-center">
-            <div class="container">
-              <div class="row justify-content-center">
-                <div class="col-lg-8">
-                  <!-- Portfolio Modal - Title-->
-                  <h2
-                    class="portfolio-modal-title text-secondary text-uppercase mb-0"
-                    id="portfolioModal9Label"
-                  >
-                    Covid-19 Stats App
-                  </h2>
-                  <!-- Icon Divider-->
-                  <div class="divider-custom">
-                    <div class="divider-custom-line"></div>
-                    <div class="divider-custom-icon">
-                      <i class="fas fa-star"></i>
-                    </div>
-                    <div class="divider-custom-line"></div>
-                  </div>
-                  <!-- Portfolio Modal - Image-->
-                  <img
-                    class="img-fluid rounded mb-5"
-                    src="assets/img/portfolio/covidstats.jpg"
-                    alt="Covid-19 Stats App"
-                  />
-                  <!-- Portfolio Modal - Text-->
-                  <ul class="list-group mb-5">
-                    <li class="list-group-item">
-                      A meticulously designed Flutter application provides real-time updates on Covid-19 statistics, presented in an organized and uniform fashion.
-                    </li>
-                    <li class="list-group-item">
-                      Leveraging the Flutter UI Kit and the Novel Covid API, this application fetches the latest data on Covid-19 and presents it consistently.
-                    </li>
-                    <li class="list-group-item">
-                      The application furnishes a comprehensive range of information concerning the pandemic, including global confirmed cases, the most impacted nations, and state-specific infection counts within India. 
-                    </li>
-                    <li class="list-group-item">
-                      Upon launching the application, users gain access to global Covid-19 statistics and information on the most affected countries in English and Kannada languages.
-                    </li>
-                  </ul>
-
-                  <button
-                    class="btn btn-primary"
-                    onclick="location.href='https://github.com/vijethph/CovidStatsApp'"
-                    data-dismiss="modal"
-                  >
-                    <i class="fas fa-code fa-fw"></i> View Code
-                  </button>
-                </div>
+        <div class="modal fade" id="projectModal9" tabindex="-1" aria-labelledby="projectModal9Label">
+          <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="projectModal9Label">Insight</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img class="modal-project-cover" src="assets/img/portfolio/InsightArchitecture3.png" alt="Insight screenshot" width="865" height="885" loading="lazy" decoding="async">
+                <p class="lead">Developed a Flutter app to help blind people, incorporating face and speech recognition, object detection, OCR with voice output, text summarization, language translation, GPS location tracking and video call features</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Developed a Flutter app to help blind people, incorporating face and speech recognition, object detection, OCR with voice output, text summarization, language translation, GPS location tracking and video call features</li>
+                  <li>Utilized Firebase ML vision to detect human faces, and optical character recognition(OCR) for real-world text, with text-to-speech output</li>
+                  <li>Built and deployed a Flask server to provide automatic text summarization feature as an API, which uses Sumy, Trafilatura and Latent Semantic Analysis (LSA) for the process</li>
+                </ul>
+                <h4 class="modal-section-title">Tech Stack</h4>
+                <p class="px-tech-stack">Flutter, Python, Flask, Sumy, Trafilatura, Firebase ML vision, Tensorflow Lite, Google Translate API, IBM Watson Text-to-Speech, Agora Cloud SDK, Docker Compose, Okteto Cloud Kubernetes and Container Registry</p>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-primary" href="https://github.com/vijethph/Insight" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i><span>View Code</span>
+                </a>
               </div>
             </div>
           </div>
         </div>
-      </div>
+        <div class="modal fade" id="projectModal10" tabindex="-1" aria-labelledby="projectModal10Label">
+          <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="projectModal10Label">FeedHub</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img class="modal-project-cover" src="assets/img/portfolio/FeedHubRSS.png" alt="FeedHub screenshot" width="1100" height="547" loading="lazy" decoding="async">
+                <p class="lead">Developed a News Aggregator and RSS Reader app with Vue.js and Firebase</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Developed a News Aggregator and RSS Reader app with Vue.js and Firebase</li>
+                  <li>Incorporated Firebase Auth and Azure AD to create a secure user login and register page with Google Sign-in, Microsoft Sign-in and password reset features</li>
+                  <li>Leveraged GitHub Actions to create a fully automated CI/CD pipeline to deploy the app to Firebase Hosting</li>
+                  <li>Utilizes OpenWeatherMap API to get current weather, NewsAPI to fetch latest news from different sources around the world, and enables user to share news articles across various social media platforms</li>
+                </ul>
+                <h4 class="modal-section-title">Tech Stack</h4>
+                <p class="px-tech-stack">Vue.js Framework, Firebase Auth, Firestore DB, Azure Functions</p>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-primary" href="https://github.com/vijethph/FeedHub" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i><span>View Code</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="projectModal11" tabindex="-1" aria-labelledby="projectModal11Label">
+          <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="projectModal11Label">PlacementCell</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img class="modal-project-cover" src="assets/img/portfolio/ide.png" alt="PlacementCell screenshot" width="1100" height="687" loading="lazy" decoding="async">
+                <p class="lead">Developed a MERN Stack App that provides a recruitment training platform for students</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Developed a MERN Stack App that provides a recruitment training platform for students, with attributes like user authentication, discussion forum, quiz, videos playlist and dashboard for company updates</li>
+                  <li>Utilized HackerEarth API to create a functional code compiler with support for C, C++, Java and Python Languages</li>
+                  <li>Leveraged GitHub Actions to create a fully automated CI/CD pipeline to deploy the app to Azure App Service</li>
+                </ul>
+                <h4 class="modal-section-title">Tech Stack</h4>
+                <p class="px-tech-stack">MongoDB, Express and React Frameworks, Node.js runtime</p>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-primary" href="https://github.com/vijethph/PlacementCell" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i><span>View Code</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="projectModal12" tabindex="-1" aria-labelledby="projectModal12Label">
+          <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="projectModal12Label">Cinematics</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <img class="modal-project-cover" src="assets/img/portfolio/cinematicshomepage.jpg" alt="Cinematics screenshot" width="1100" height="538" loading="lazy" decoding="async">
+                <p class="lead">Developed a Spring Boot Application that gives basic information about movies, based on user&#39;s queries.</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>A Spring Boot Application that gives basic information about movies, based on user&#39;s queries</li>
+                  <li>Users can search for their favourite movies, actors and directors and view corresponding details</li>
+                  <li>Application has custom movie search abilities based on language, genre and can filter and sort the results based on any movie criteria</li>
+                </ul>
+                <h4 class="modal-section-title">Tech Stack</h4>
+                <p class="px-tech-stack">Spring Framework, Hibernate ORM, Java, PostgreSQL DB as backend, and Thymeleaf Engine, HTML, CSS and JavaScript as frontend</p>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-primary" href="https://github.com/vijethph/Cinematics" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i><span>View Code</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="expModal1" tabindex="-1" aria-labelledby="expModal1Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="expModal1Label">Senior Software Engineer</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2"><a href="https://www.qualcomm.com/" target="_blank" rel="noopener">Qualcomm</a></p>
+                <span class="px-date mb-3">Jun 2025 - Present</span>
+                <p class="px-summary mt-3">Working as a Senior Software Engineer at Qualcomm, where I am involved in building observability solutions for data center AI infrastructure</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Built observability solutions for data center AI infrastructure, including a metrics collection and visualization platform, to improve the performance and reliability of AI workloads</li>
+                </ul>
+
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://www.qualcomm.com/" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Company website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="expModal2" tabindex="-1" aria-labelledby="expModal2Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="expModal2Label">Software Engineer Intern - Cloud DB and Storage</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2"><a href="https://www.ebay.com/" target="_blank" rel="noopener">eBay</a></p>
+                <span class="px-date mb-3">May 2025 - Jun 2025</span>
+                <p class="px-summary mt-3">Worked as a Software Engineer Intern at eBay, where I was involved in implementing multi-tenant support for a graph database</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Implemented and tested an approval-gated image update workflow in a graph database coordinator to support controlled, auditable, non-destructive NuGraph service image rollouts across clusters</li>
+                </ul>
+
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://www.ebay.com/" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Company website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="expModal3" tabindex="-1" aria-labelledby="expModal3Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="expModal3Label">Senior Software Engineer</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2"><a href="https://cimpress.com/" target="_blank" rel="noopener">Cimpress</a></p>
+                <span class="px-date mb-3">Jan 2023 - Aug 2025</span>
+                <p class="px-summary mt-3">Worked as a Senior Software Engineer at Cimpress, where I was involved in the development of various projects related to data engineering and cloud computing</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Built an API using AWS ECS Fargate and ElastiCache to serve as a wrapper for Segment&#39;s Profile API to overcome its limitations, such as lack of CORS, caching and to improve response times. Implemented a blue-green deployment strategy using AWS CodeDeploy and set up auto-scaling rules to handle increased traffic for the API. Utilized AWS KMS and Secrets Manager to securely store and rotate Segment access tokens, and established JWT and OIDC session token-based authentication for the API.</li>
+                  <li>Achieved streamlined marketing operations through the development of a marketing automation solution, generating and sending generic/unique discount codes via email campaigns. Utilized AWS DynamoDB to store campaign data and discount codes, tracking ROI by integrating with Segment and Snowflake.</li>
+                  <li>Enhanced cost management and security by tagging AWS resources and implementing Akeyless Gateway for client credential rotation, achieving RFC-3 compliance. Remediated critical vulnerabilities in code, containers, and infrastructure using Snyk SAST and SCA, while addressing cloud risks detected by Orca to ensure a secure and compliant environment.</li>
+                </ul>
+                <details class="px-more label-toggle" data-more="Show all 6 highlights" data-less="Hide more highlights">
+                  <summary>Show all 6 highlights</summary>
+                  <ul class="px-list">
+                    <li>Orchestrated seamless Single-Sign-On across all Segment workspaces using Auth0 Regular Web Page Clients and CloudFront Functions, configuring Auth0 IdP with Segment for secure authentication. Set up custom DNS records for domain security and streamlined login processes.</li>
+                    <li>Facilitated team-wide upskilling and improved onboarding efficiency by mentoring new hires, conducting workshops on technologies like TypeScript, Postgres, and React, and configuring reusable CI/CD pipelines for testing, code quality, and security checks while documenting best practices for long-term consistency.</li>
+                    <li>Designed and released a custom Apache Airflow operator for managing dbt job executions, streamlining workflows by enabling status retrieval and log tracking within Airflow, and published it as a Python package on the company’s internal PyPI Artifactory.</li>
+                  </ul>
+                </details>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://cimpress.com/" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Company website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="expModal4" tabindex="-1" aria-labelledby="expModal4Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="expModal4Label">Software Engineer</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2"><a href="https://cimpress.com/" target="_blank" rel="noopener">Cimpress</a></p>
+                <span class="px-date mb-3">Aug 2021 - Dec 2022</span>
+                <p class="px-summary mt-3">Worked as a Software Engineer at Cimpress, where I was involved in the development of various projects related to data engineering and cloud computing</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Enhanced customer support efficiency by 60% by developing an applet within the internal portal to display real-time customer insights, including RFM (Recency, Frequency, Monetary value) scores, recent orders, industry, and spending habits</li>
+                  <li>Improved sales performance tracking and KPI monitoring by 40% by implementing a robust data pipeline to transmit quote-related information from internal services to Segment and HubSpot, converting generic quotes into actionable deals and enabling the sales team to access Kanban-style boards within HubSpot for streamlined quote management and automated workflows</li>
+                  <li>Implemented a data synchronization pipeline to convert commercetools order data into HubSpot deals for a business, optimizing marketing workflows by facilitating the migration of 80% of transactional emails from legacy systems. Leveraged AWS ElastiCache for efficient HubSpot ID storage, resulting in significant API call reduction and faster syncing. Utilized a First-In, First-Out (FIFO) queue system to ensure orderly event processing and eliminate duplicates, contributing to annual savings of 15,000 EUR</li>
+                </ul>
+                <details class="px-more label-toggle" data-more="Show all 6 highlights" data-less="Hide more highlights">
+                  <summary>Show all 6 highlights</summary>
+                  <ul class="px-list">
+                    <li>Improved customer communication for agents by 40% by developing custom internal applications for multiple businesses, allowing agents to efficiently handle transactional and marketing emails by viewing, sorting, and downloading emails with attachments seamlessly</li>
+                    <li>Built a scalable service in Salesforce Marketing Cloud to handle transactional email delivery through server-side scripts, facilitating seamless retrieval, deduplication, and storage of emails in AWS S3 via an AWS ECS Fargate cluster which processed over a million API calls daily, ensuring reliable email processing and storage efficiency</li>
+                    <li>Enhanced marketing campaign performance tracking by 35% by building data pipelines to synchronize opt-in/out statuses and transfer marketing campaign data from Mailchimp to Segment in real time</li>
+                  </ul>
+                </details>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://cimpress.com/" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Company website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="expModal5" tabindex="-1" aria-labelledby="expModal5Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="expModal5Label">Web Developer Intern</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2"><a href="https://www.sahutechnologies.com/" target="_blank" rel="noopener">Sahu Technologies</a></p>
+                <span class="px-date mb-3">Aug 2020 - Aug 2020</span>
+                <p class="px-summary mt-3">Worked as a Web Developer Intern at Sahu Technologies, where I was involved in the development of various web applications</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Built a fully functional responsive Boat Dealer landing page with animated features and counters using HTML, Bootstrap CSS and JavaScript</li>
+                  <li>Designed and developed a responsive Music Band contact page with effective calls-to-action and social media links</li>
+                </ul>
+
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://www.sahutechnologies.com/" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Company website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="expModal6" tabindex="-1" aria-labelledby="expModal6Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="expModal6Label">Mobile App Developer Intern</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2"><a href="https://www.eflipmagazine.com/" target="_blank" rel="noopener">e-flip Magazine</a></p>
+                <span class="px-date mb-3">Jun 2020 - Jun 2020</span>
+                <p class="px-summary mt-3">Worked as a Mobile App Developer Intern at e-flip Magazine, where I was involved in the development of a mobile application for the magazine</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Conceptualized and formulated the conversion of Company website into Android App</li>
+                  <li>Developed suitable layouts for elements, created deep links to app content</li>
+                </ul>
+
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://www.eflipmagazine.com/" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Company website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="expModal7" tabindex="-1" aria-labelledby="expModal7Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="expModal7Label">Intern</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2"><a href="https://in.linkedin.com/company/verzeo" target="_blank" rel="noopener">Verzeo</a></p>
+                <span class="px-date mb-3">Apr 2020 - May 2020</span>
+                <p class="px-summary mt-3">Worked as an Intern at Verzeo, where I was involved in various projects related to data analysis and machine learning</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Performed Exploratory Data Analysis on students performance in exams</li>
+                  <li>Assisted in building a ML model to predict the cost of Used Cars</li>
+                </ul>
+
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://in.linkedin.com/company/verzeo" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Company website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="volModal1" tabindex="-1" aria-labelledby="volModal1Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="volModal1Label">Met Éireann</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2">Volunteer Citizen Scientist</p>
+                <span class="px-date">Jan 2026 - Present</span>
+                <p class="px-summary mt-3">Worked as a volunteer citizen scientist on Irish Weather Rescue, digitizing historical rainfall records</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Digitized and transcribed historical rainfall records for Irish Weather Rescue, preserving station metadata and daily rainfall values to support the conversion of 3.5M+ observations into usable climate data</li>
+                </ul>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://www.zooniverse.org/projects/met-rhonda/irish-weather-rescue" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Organization website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="volModal2" tabindex="-1" aria-labelledby="volModal2Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="volModal2Label">UCD Circular</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2">Sustainability Contributor</p>
+                <span class="px-date">Feb 2026 - Apr 2026</span>
+                <p class="px-summary mt-3">Facilitated clothing swaps, repair cafés, and reuse workshops for UCD Circular while coordinating logistics at the Slow Fashion Show</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Supported campus-based circular economy initiatives by facilitating clothing swaps, assisting with repair cafés and reuse workshops at The Corner, helping students reduce textile waste and promote conscious consumption</li>
+                  <li>Coordinated audience seating and ushered guests at the UCD Slow Fashion Show, while assisting backstage with quick-change logistics to ensure smooth event execution</li>
+                  <li>Facilitated the Re-Turn awareness campaign with volunteers across the campuses, engaging students through pop-up stands and interactive challenges to promote circular economy practices, responsible waste disposal and the Deposit Return Scheme</li>
+                </ul>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://www.linkedin.com/company/ucd-circular" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Organization website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="volModal3" tabindex="-1" aria-labelledby="volModal3Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="volModal3Label">Flossie and the Beach Cleaners</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2">Community Volunteer</p>
+                <span class="px-date">Nov 2025 - Jun 2026</span>
+                <p class="px-summary mt-3">Worked as a community volunteer, helping collect litter to support local coastline preservation</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Volunteered with the team to collect over 130 kg of litter and preserve local coastlines, supporting community-led efforts to reduce plastic pollution</li>
+                </ul>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://flossieandthebeachcleaners.com/volunteer/" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Organization website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="volModal4" tabindex="-1" aria-labelledby="volModal4Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="volModal4Label">eBay</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2">Corporate Fundraiser</p>
+                <span class="px-date">May 2025 - Jun 2025</span>
+                <p class="px-summary mt-3">Worked as a corporate fundraiser for eBay, raising funds for the Children’s Health Foundation</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Collaborated with a team of five to raise over €1700 for the Children’s Health Foundation through Clash of the Companies, contributing to vital care and support for sick children</li>
+                </ul>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://www.ebayinc.com/impact/ebay-foundation/" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Organization website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="volModal5" tabindex="-1" aria-labelledby="volModal5Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="volModal5Label">UCD Harry Potter Society</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2">Head of Ravenclaw House</p>
+                <span class="px-date">Sep 2025 - Aug 2026</span>
+                <p class="px-summary mt-3">Led Ravenclaw House engagement through weekly challenges, a points system, and social media promotions for the society&#39;s events</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Orchestrated and executed logistical planning for large-scale community and fostered member engagement by devising weekly themed challenges and managing a competitive, year-long points system</li>
+                  <li>Coordinated and publicized social media promotions and event announcements for the society&#39;s Spring Soiree, driving attendee engagement for a themed celebration</li>
+                </ul>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://ucdsocieties.ie/harrypotter/" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Organization website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="volModal6" tabindex="-1" aria-labelledby="volModal6Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="volModal6Label">UCD Pelicon</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2">Event Operations Assistant</p>
+                <span class="px-date">Mar 2026 - Mar 2026</span>
+                <p class="px-summary mt-3">Coordinated attendee flow and organized equipment to ensure smooth operations at the student gaming convention</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Coordinated attendee flow at the annual weekend-long gaming convention, guiding participants to gaming stations and organizing equipment, seating, and venue setup to ensure smooth event operations</li>
+                </ul>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://linktr.ee/ucdpelicon" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Organization website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="volModal7" tabindex="-1" aria-labelledby="volModal7Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="volModal7Label">Movember</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2">Student Fundraiser</p>
+                <span class="px-date">Nov 2025 - Nov 2025</span>
+                <p class="px-summary mt-3">Worked as a student fundraiser with the UCD Engineering Society Movember team, raising €100+ for men’s health</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Collaborated with UCD Engineering Society&#39;s Movember team to raise over €100 in support of men’s health, advocating for mental health awareness and disease prevention</li>
+                </ul>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://movember.com/t/ucd-engsoc-1/" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Organization website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="volModal8" tabindex="-1" aria-labelledby="volModal8Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="volModal8Label">Mozilla</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2">Localization Volunteer</p>
+                <span class="px-date">May 2024 - Aug 2025</span>
+                <p class="px-summary mt-3">Worked as a Localization Volunteer in Mozilla, where I was involved in various projects related to localization and translation</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Contributed over 50 translations to Mozilla Firefox in Kannada, improving accessibility and user experience for regional users</li>
+                </ul>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://mozilla-l10n.github.io/introduction/" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Organization website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal fade" id="volModal9" tabindex="-1" aria-labelledby="volModal9Label">
+          <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" id="volModal9Label">Google Developer Student Club RNSIT</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                <p class="px-role mb-2">Core Team Member</p>
+                <span class="px-date">Mar 2021 - Jul 2021</span>
+                <p class="px-summary mt-3">Worked as a Core Team Member in Google Developer Student Club RNSIT, where I was involved in various projects related to web development and competitive programming</p>
+                <h4 class="modal-section-title">Highlights</h4>
+                <ul class="px-list">
+                  <li>Revamped DSC website and implemented new features, including an informative wiki to guide students, and archives for previously conducted DSC events</li>
+                  <li>Developed a blog website for students to create, edit, post and share technical articles, using Netlify CMS and Hugo with user authentication and live preview attributes</li>
+                  <li>Collaborated with Competitive Programming Team to test and review coding problems with an unbiased point of view</li>
+                  <li>Reviewed and critiqued submissions for Web Development Competition, thereby expediting the evaluation process</li>
+                </ul>
+              </div>
+              <div class="modal-footer">
+                <a class="btn btn-outline-light" href="https://dscrnsit.github.io/" target="_blank" rel="noopener">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Organization website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+<!-- /@resume:modals -->
     </div>
 
-    <!-- Bootstrap core JS-->
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
-      integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
-      crossorigin="anonymous"
-    ></script>
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.bundle.min.js"
-      integrity="sha512-wV7Yj1alIZDqZFCUQJy85VN+qvEIly93fIQAN7iqDFCPEucLCeNFz4r35FCo9s6WrpdDQPi80xbljXB8Bjtvcg=="
-      crossorigin="anonymous"
-    ></script>
-    <!-- Third party plugin JS-->
-    <script
-      src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"
-      integrity="sha512-z4OUqw38qNLpn1libAN9BsoDx6nbNFio5lA6CuTp9NlK83b89hgyCVq+N5FdBJptINztxn1Z3SaKSKUS5UP60Q=="
-      crossorigin="anonymous"
-    ></script>
-    <!-- Contact form JS-->
-    <script src="assets/mail/jqBootstrapValidation.js"></script>
-    <script src="assets/mail/contact_me.js"></script>
-    <!-- Core theme JS-->
-    <script src="js/scripts.js"></script>
-    <script src="app.js"></script>
+    <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/app.js"></script>
+    <script type="module" src="js/effects.js"></script>
   </body>
 </html>
