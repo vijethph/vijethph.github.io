@@ -1,7 +1,7 @@
 /* Service worker for portfolio PWA. */
 
 const APP_PREFIX = "Vijeth Portfolio";
-const VERSION = "version_12";
+const VERSION = "version_13";
 const CACHE_NAME = `${APP_PREFIX} ${VERSION}`;
 
 const PRECACHE = [
