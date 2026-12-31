@@ -1,7 +1,7 @@
 /* Service worker for portfolio PWA. */
 
 const APP_PREFIX = "Vijeth Portfolio";
-const VERSION = "version_13";
+const VERSION = "version_14";
 const CACHE_NAME = `${APP_PREFIX} ${VERSION}`;
 
 const PRECACHE = [
@@ -45,6 +45,9 @@ const PRECACHE = [
   "/assets/img/sections/side-stars.png",
   "/assets/img/sections/side-lanterns.png",
   "/assets/img/sections/side-circuit.png",
+  "/assets/img/sections/side-books.png",
+  "/assets/img/sections/side-medals.png",
+  "/assets/img/sections/side-sprouts.png",
   /* @sw:project-images:start */
   "/assets/img/covers/aegis.png",
   "/assets/img/covers/ar-adblocker.png",

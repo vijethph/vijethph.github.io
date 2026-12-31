@@ -325,6 +325,7 @@ img { image-rendering: pixelated; }
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center center;
   image-rendering: pixelated;
   opacity: 0.72;
 }
@@ -851,11 +852,23 @@ details.px-more .px-list { margin-top: 0.6rem; }
   --side-stars: url("../assets/img/sections/side-stars.png");
   --side-lanterns: url("../assets/img/sections/side-lanterns.png");
   --side-circuit: url("../assets/img/sections/side-circuit.png");
+  --side-books: url("../assets/img/sections/side-books.png");
+  --side-medals: url("../assets/img/sections/side-medals.png");
+  --side-sprouts: url("../assets/img/sections/side-sprouts.png");
   --side-art: var(--side-lanterns);
 }
-#about, #certifications, #volunteering { --side-art: var(--side-lanterns); }
-#projects, #education, #achievements { --side-art: var(--side-stars); }
-#experience, #skills, #publications { --side-art: var(--side-circuit); }
+/* Six-strip rotation down the page; strips ship with transparent
+   backgrounds so the motifs blend over tinted and untinted sections. */
+#about { --side-art: var(--side-lanterns); }
+#projects { --side-art: var(--side-stars); }
+#experience { --side-art: var(--side-circuit); }
+#education { --side-art: var(--side-books); }
+#certifications { --side-art: var(--side-medals); }
+#skills { --side-art: var(--side-circuit); }
+#achievements { --side-art: var(--side-medals); }
+#volunteering { --side-art: var(--side-sprouts); }
+#publications { --side-art: var(--side-books); }
+#contact { --side-art: var(--side-lanterns); }
 
 .page-section::before,
 .page-section::after {
